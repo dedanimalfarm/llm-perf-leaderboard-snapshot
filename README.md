@@ -8,12 +8,11 @@ by Hugging Face / Optimum, processed locally from the underlying dataset
 
 | File | Hardware | Rows |
 |---|---|---|
+| `data/llm-perf-leaderboard-1xA10.csv` | NVIDIA A10 24 GB (150 W) | 1736 |
 | `data/llm-perf-leaderboard-1xA100.csv` | NVIDIA A100 80 GB (275 W) | 287 |
-| `data/llm-perf-leaderboard-1xT4.csv` | NVIDIA T4 16 GB (70 W) | 455 |
+| `data/llm-perf-leaderboard-1xT4.csv` | NVIDIA T4 16 GB (70 W) | 975 |
 | `data/llm-perf-leaderboard-32vCPU-C7i.csv` | Intel Xeon SPR (AWS c7i, 32 vCPU, 385 W) | 297 |
 | `data/_summary.csv` | summary index | — |
-
-> 1×A10 was empty in the source dataset at snapshot time, so it is not included.
 
 ## Columns
 
@@ -32,10 +31,13 @@ is a Gradio app that pulls the dataset above and merges it with the Open-LLM
 benchmark scores (`llm-df.csv`). We replicated its processing pipeline locally:
 
 1. `git clone https://huggingface.co/datasets/optimum-benchmark/llm-perf-leaderboard`
-2. For each `(machine, hardware_type, subsets, backends)` from the Space's
+2. **`git lfs pull`** — the bigger CSVs (including all 1×A10 files) are stored
+   via Git LFS; without this step they appear as 133-byte pointer stubs and the
+   Space will silently show empty leaderboards for the affected machines.
+3. For each `(machine, hardware_type, subsets, backends)` from the Space's
    `hardware.yaml`, concatenate matching `perf-df-*.csv` files and merge with
    `llm-df.csv` on `Model`.
-3. Apply the same column renames, quantization/kernel labelling, sorting and
+4. Apply the same column renames, quantization/kernel labelling, sorting and
    rounding as in [`src/llm_perf.py`](https://huggingface.co/spaces/optimum/llm-perf-leaderboard/blob/main/src/llm_perf.py).
 
 See `process_leaderboard.py` for the script.
