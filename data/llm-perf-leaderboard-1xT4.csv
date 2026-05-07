@@ -1,0 +1,456 @@
+Experiment 🧪,Model 🤗,Prefill (s),Per Token (s),Decode (tokens/s),Energy (tokens/kWh),Backend 🏭,Precision 📥,Quantization 🗜️,Attention 👁️,Kernel ⚛️,Architecture 🏛️,End-to-End (s),Open LLM Score (%),Params (B),Memory (MB)
+8bit-bnb-eager,microsoft/Phi-3-mini-4k-instruct,0.094,0.0918056945800781,10.872,242054.673,pytorch,float16,BnB.8bit,Eager,No Kernel,Phi3ForCausalLM,5.889,27.2,3,4344.502
+4bit-bnb-eager,microsoft/Phi-3-mini-4k-instruct,0.519,0.0535243034362793,18.653,380579.469,pytorch,float16,BnB.4bit,Eager,No Kernel,Phi3ForCausalLM,3.899,27.2,3,2984.872
+4bit-gptq-exllama-v2-eager,microsoft/Phi-3-mini-4k-instruct,0.12,0.0349764804840087,28.539,614602.889,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Phi3ForCausalLM,2.328,27.2,3,2674.711
+4bit-gptq-exllama-v1-eager,microsoft/Phi-3-mini-4k-instruct,0.12,0.0336409111022949,29.673,616350.878,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Phi3ForCausalLM,2.243,27.2,3,2674.711
+8bit-bnb-eager,microsoft/Phi-3-mini-4k-instruct,0.094,0.0918056945800781,10.872,242054.673,pytorch,float16,BnB.8bit,Eager,No Kernel,Phi3ForCausalLM,5.889,25.97,3,4344.502
+4bit-bnb-eager,microsoft/Phi-3-mini-4k-instruct,0.519,0.0535243034362793,18.653,380579.469,pytorch,float16,BnB.4bit,Eager,No Kernel,Phi3ForCausalLM,3.899,25.97,3,2984.872
+4bit-gptq-exllama-v2-eager,microsoft/Phi-3-mini-4k-instruct,0.12,0.0349764804840087,28.539,614602.889,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Phi3ForCausalLM,2.328,25.97,3,2674.711
+4bit-gptq-exllama-v1-eager,microsoft/Phi-3-mini-4k-instruct,0.12,0.0336409111022949,29.673,616350.878,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Phi3ForCausalLM,2.243,25.97,3,2674.711
+8bit-bnb-eager,meta-llama/Meta-Llama-3-8B-Instruct,0.13,0.1286847839355469,7.758,168564.292,pytorch,float16,BnB.8bit,Eager,No Kernel,LlamaForCausalLM,8.243,23.91,8,9177.326
+8bit-bnb-sdpa,meta-llama/Meta-Llama-3-8B-Instruct,0.126,0.1241357917785644,8.053,175620.072,pytorch,float16,BnB.8bit,SDPA,No Kernel,LlamaForCausalLM,7.965,23.91,8,9177.194
+4bit-bnb-eager,meta-llama/Meta-Llama-3-8B-Instruct,1.039,0.0797622566223144,12.519,241584.467,pytorch,float16,BnB.4bit,Eager,No Kernel,LlamaForCausalLM,6.075,23.91,8,6470.131
+4bit-bnb-sdpa,meta-llama/Meta-Llama-3-8B-Instruct,1.037,0.0789531211853027,12.625,243063.509,pytorch,float16,BnB.4bit,SDPA,No Kernel,LlamaForCausalLM,6.017,23.91,8,6470.0
+4bit-gptq-exllama-v2-eager,meta-llama/Meta-Llama-3-8B-Instruct,0.208,0.0342131843566894,29.144,556185.381,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,LlamaForCausalLM,2.367,23.91,8,5923.053
+4bit-gptq-exllama-v1-eager,meta-llama/Meta-Llama-3-8B-Instruct,0.207,0.0337601928710937,29.535,571080.294,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,LlamaForCausalLM,2.341,23.91,8,5923.053
+4bit-gptq-exllama-v1-sdpa,meta-llama/Meta-Llama-3-8B-Instruct,0.2,0.0304142560958862,32.776,640613.195,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,LlamaForCausalLM,2.124,23.91,8,5922.922
+4bit-gptq-exllama-v2-sdpa,meta-llama/Meta-Llama-3-8B-Instruct,0.201,0.02990718460083,33.322,644133.891,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,LlamaForCausalLM,2.091,23.91,8,5922.922
+8bit-bnb-eager,meta-llama/Meta-Llama-3-8B-Instruct,0.13,0.1286847839355469,7.758,168564.292,pytorch,float16,BnB.8bit,Eager,No Kernel,LlamaForCausalLM,8.243,20.48,8,9177.326
+8bit-bnb-sdpa,meta-llama/Meta-Llama-3-8B-Instruct,0.126,0.1241357917785644,8.053,175620.072,pytorch,float16,BnB.8bit,SDPA,No Kernel,LlamaForCausalLM,7.965,20.48,8,9177.194
+4bit-bnb-eager,meta-llama/Meta-Llama-3-8B-Instruct,1.039,0.0797622566223144,12.519,241584.467,pytorch,float16,BnB.4bit,Eager,No Kernel,LlamaForCausalLM,6.075,20.48,8,6470.131
+4bit-bnb-sdpa,meta-llama/Meta-Llama-3-8B-Instruct,1.037,0.0789531211853027,12.625,243063.509,pytorch,float16,BnB.4bit,SDPA,No Kernel,LlamaForCausalLM,6.017,20.48,8,6470.0
+4bit-gptq-exllama-v2-eager,meta-llama/Meta-Llama-3-8B-Instruct,0.208,0.0342131843566894,29.144,556185.381,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,LlamaForCausalLM,2.367,20.48,8,5923.053
+4bit-gptq-exllama-v1-eager,meta-llama/Meta-Llama-3-8B-Instruct,0.207,0.0337601928710937,29.535,571080.294,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,LlamaForCausalLM,2.341,20.48,8,5923.053
+4bit-gptq-exllama-v1-sdpa,meta-llama/Meta-Llama-3-8B-Instruct,0.2,0.0304142560958862,32.776,640613.195,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,LlamaForCausalLM,2.124,20.48,8,5922.922
+4bit-gptq-exllama-v2-sdpa,meta-llama/Meta-Llama-3-8B-Instruct,0.201,0.02990718460083,33.322,644133.891,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,LlamaForCausalLM,2.091,20.48,8,5922.922
+4bit-bnb-eager,Qwen/Qwen1.5-14B,1.913,0.1495091476440429,6.687,128624.589,pytorch,float16,BnB.4bit,Eager,No Kernel,Qwen2ForCausalLM,11.342,20.22,14,11624.262
+4bit-bnb-sdpa,Qwen/Qwen1.5-14B,1.901,0.1485762557983398,6.722,129486.754,pytorch,float16,BnB.4bit,SDPA,No Kernel,Qwen2ForCausalLM,11.284,20.22,14,11624.131
+4bit-bnb-eager,Qwen/Qwen1.5-14B,1.79,0.1397937469482421,7.14,137463.986,pytorch,float16,BnB.4bit,Eager,No Kernel,Qwen2ForCausalLM,10.617,20.22,14,11624.264
+4bit-bnb-sdpa,Qwen/Qwen1.5-14B,1.778,0.1389737396240234,7.182,138360.137,pytorch,float16,BnB.4bit,SDPA,No Kernel,Qwen2ForCausalLM,10.555,20.22,14,11624.133
+4bit-gptq-exllama-v2-eager,Qwen/Qwen1.5-14B,0.388,0.0466583194732666,21.419,412483.745,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Qwen2ForCausalLM,3.33,20.22,14,11070.473
+4bit-gptq-exllama-v1-eager,Qwen/Qwen1.5-14B,0.387,0.0465852642059326,21.432,412408.209,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Qwen2ForCausalLM,3.325,20.22,14,11070.473
+4bit-gptq-exllama-v2-eager,Qwen/Qwen1.5-14B,0.383,0.0463137741088867,21.566,415573.505,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Qwen2ForCausalLM,3.305,20.22,14,11070.473
+4bit-gptq-exllama-v1-eager,Qwen/Qwen1.5-14B,0.383,0.0460817756652832,21.663,416112.985,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Qwen2ForCausalLM,3.289,20.22,14,11070.473
+4bit-gptq-exllama-v1-sdpa,Qwen/Qwen1.5-14B,0.378,0.0459714241027832,21.734,388122.951,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,Qwen2ForCausalLM,3.279,20.22,14,11070.473
+4bit-gptq-exllama-v2-sdpa,Qwen/Qwen1.5-14B,0.377,0.0459193439483642,21.759,390194.721,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,Qwen2ForCausalLM,3.273,20.22,14,11070.473
+4bit-gptq-exllama-v1-sdpa,Qwen/Qwen1.5-14B,0.373,0.0456684303283691,21.892,420772.172,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,Qwen2ForCausalLM,3.252,20.22,14,11070.473
+4bit-gptq-exllama-v2-sdpa,Qwen/Qwen1.5-14B,0.373,0.0456529598236084,21.904,420808.288,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,Qwen2ForCausalLM,3.249,20.22,14,11070.473
+4bit-gptq-exllama-v2-eager,mistralai/Mistral-7B-Instruct-v0.2,0.205,0.0377600975036621,26.418,513971.52,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,MistralForCausalLM,2.586,18.44,7,4345.86
+4bit-gptq-exllama-v1-eager,mistralai/Mistral-7B-Instruct-v0.2,0.204,0.0370456008911132,26.884,517110.378,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,MistralForCausalLM,2.548,18.44,7,4345.86
+4bit-gptq-exllama-v1-sdpa,mistralai/Mistral-7B-Instruct-v0.2,0.199,0.0347668495178222,28.68,552902.823,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,MistralForCausalLM,2.395,18.44,7,4345.729
+4bit-gptq-exllama-v2-sdpa,mistralai/Mistral-7B-Instruct-v0.2,0.199,0.034056095123291,29.263,574293.409,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,MistralForCausalLM,2.352,18.44,7,4345.729
+4bit-bnb-eager,HuggingFaceH4/zephyr-7b-beta,1.041,0.0759092788696289,13.142,254853.429,pytorch,float16,BnB.4bit,Eager,No Kernel,MistralForCausalLM,5.835,17.72,7,4906.177
+4bit-bnb-sdpa,HuggingFaceH4/zephyr-7b-beta,1.043,0.0751022415161132,13.28,257014.811,pytorch,float16,BnB.4bit,SDPA,No Kernel,MistralForCausalLM,5.786,17.72,7,4906.045
+8bit-bnb-eager,HuggingFaceH4/zephyr-7b-beta,0.126,0.0695874252319335,14.321,286948.745,pytorch,float16,BnB.8bit,Eager,No Kernel,MistralForCausalLM,4.526,17.72,7,7590.68
+8bit-bnb-sdpa,HuggingFaceH4/zephyr-7b-beta,0.119,0.0651460189819335,15.32,304084.522,pytorch,float16,BnB.8bit,SDPA,No Kernel,MistralForCausalLM,4.232,17.72,7,7590.548
+4bit-gptq-exllama-v1-eager,HuggingFaceH4/zephyr-7b-beta,0.207,0.0369906883239746,26.997,531681.618,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,MistralForCausalLM,2.542,17.72,7,4345.861
+4bit-gptq-exllama-v2-eager,HuggingFaceH4/zephyr-7b-beta,0.208,0.0366634082794189,27.167,526734.032,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,MistralForCausalLM,2.524,17.72,7,4345.861
+4bit-gptq-exllama-v2-sdpa,HuggingFaceH4/zephyr-7b-beta,0.198,0.0334562225341796,29.814,575993.314,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,MistralForCausalLM,2.312,17.72,7,4345.73
+4bit-gptq-exllama-v1-sdpa,HuggingFaceH4/zephyr-7b-beta,0.201,0.0326692962646484,30.523,586814.615,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,MistralForCausalLM,2.265,17.72,7,4345.73
+8bit-bnb-eager,google/gemma-7b,0.145,0.1123849906921386,8.869,187639.917,pytorch,float16,BnB.8bit,Eager,No Kernel,GemmaForCausalLM,7.243,15.28,8,9856.31
+8bit-bnb-sdpa,google/gemma-7b,0.142,0.1089374732971191,9.162,192614.93,pytorch,float16,BnB.8bit,SDPA,No Kernel,GemmaForCausalLM,7.02,15.28,8,9856.31
+4bit-bnb-eager,google/gemma-7b,1.148,0.0912372665405273,10.928,209237.498,pytorch,float16,BnB.4bit,Eager,No Kernel,GemmaForCausalLM,6.913,15.28,8,6575.186
+4bit-bnb-sdpa,google/gemma-7b,1.146,0.0912282905578613,10.931,209958.188,pytorch,float16,BnB.4bit,SDPA,No Kernel,GemmaForCausalLM,6.907,15.28,8,6575.055
+4bit-gptq-exllama-v2-eager,google/gemma-7b,0.23,0.0389849777221679,25.565,498065.831,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GemmaForCausalLM,2.69,15.28,8,5959.126
+4bit-gptq-exllama-v1-eager,google/gemma-7b,0.23,0.0386348972320556,25.8,498224.155,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GemmaForCausalLM,2.67,15.28,8,5959.126
+4bit-gptq-exllama-v2-sdpa,google/gemma-7b,0.228,0.0348696479797363,28.605,558149.103,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GemmaForCausalLM,2.43,15.28,8,5958.34
+4bit-gptq-exllama-v1-sdpa,google/gemma-7b,0.228,0.0343046550750732,29.035,558595.377,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GemmaForCausalLM,2.394,15.28,8,5958.34
+8bit-bnb-eager,Qwen/Qwen1.5-7B,0.133,0.1268396797180175,7.87,164592.784,pytorch,float16,BnB.8bit,Eager,No Kernel,Qwen2ForCausalLM,8.135,15.22,7,9989.956
+8bit-bnb-eager,Qwen/Qwen1.5-7B,0.131,0.1243857765197753,8.041,173886.738,pytorch,float16,BnB.8bit,Eager,No Kernel,Qwen2ForCausalLM,7.977,15.22,7,9989.958
+8bit-bnb-sdpa,Qwen/Qwen1.5-7B,0.126,0.1204822082519531,8.284,173815.121,pytorch,float16,BnB.8bit,SDPA,No Kernel,Qwen2ForCausalLM,7.728,15.22,7,9989.956
+8bit-bnb-sdpa,Qwen/Qwen1.5-7B,0.124,0.1193461456298828,8.366,182133.402,pytorch,float16,BnB.8bit,SDPA,No Kernel,Qwen2ForCausalLM,7.665,15.22,7,9989.958
+4bit-bnb-eager,Qwen/Qwen1.5-7B,1.067,0.0811601943969726,12.278,234750.525,pytorch,float16,BnB.4bit,Eager,No Kernel,Qwen2ForCausalLM,6.201,15.22,7,7161.537
+4bit-bnb-sdpa,Qwen/Qwen1.5-7B,1.065,0.0809465751647949,12.302,236063.197,pytorch,float16,BnB.4bit,SDPA,No Kernel,Qwen2ForCausalLM,6.188,15.22,7,7161.406
+4bit-bnb-eager,Qwen/Qwen1.5-7B,1.0,0.076786334991455,12.987,249304.756,pytorch,float16,BnB.4bit,Eager,No Kernel,Qwen2ForCausalLM,5.856,15.22,7,7161.539
+4bit-bnb-sdpa,Qwen/Qwen1.5-7B,0.994,0.0763554077148437,13.068,251414.841,pytorch,float16,BnB.4bit,SDPA,No Kernel,Qwen2ForCausalLM,5.817,15.22,7,7161.408
+4bit-gptq-exllama-v2-eager,Qwen/Qwen1.5-7B,0.207,0.0348294715881347,28.639,561294.62,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Qwen2ForCausalLM,2.407,15.22,7,6917.402
+4bit-gptq-exllama-v1-eager,Qwen/Qwen1.5-7B,0.208,0.0346819686889648,28.758,555160.574,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Qwen2ForCausalLM,2.396,15.22,7,6917.402
+4bit-gptq-exllama-v1-eager,Qwen/Qwen1.5-7B,0.207,0.0345583343505859,28.81,553467.703,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Qwen2ForCausalLM,2.39,15.22,7,6917.402
+4bit-gptq-exllama-v2-eager,Qwen/Qwen1.5-7B,0.209,0.0345040473937988,28.895,558616.028,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Qwen2ForCausalLM,2.388,15.22,7,6917.402
+4bit-gptq-exllama-v2-sdpa,Qwen/Qwen1.5-7B,0.201,0.0310246400833129,32.171,632627.688,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,Qwen2ForCausalLM,2.157,15.22,7,6917.402
+4bit-gptq-exllama-v2-sdpa,Qwen/Qwen1.5-7B,0.2,0.0301387672424316,33.053,638968.385,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,Qwen2ForCausalLM,2.104,15.22,7,6917.402
+4bit-gptq-exllama-v1-sdpa,Qwen/Qwen1.5-7B,0.201,0.0299312963485717,33.28,645370.139,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,Qwen2ForCausalLM,2.09,15.22,7,6917.402
+4bit-gptq-exllama-v1-sdpa,Qwen/Qwen1.5-7B,0.2,0.029800064086914,33.367,643943.444,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,Qwen2ForCausalLM,2.086,15.22,7,6917.402
+4bit-gptq-exllama-v1-eager,Deci/DeciLM-7B,0.785,0.7426236572265625,1.347,25988.179,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,DeciLMForCausalLM,47.578,14.95,7,4514.272
+4bit-gptq-exllama-v2-eager,Deci/DeciLM-7B,0.785,0.7411553955078125,1.349,26056.311,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,DeciLMForCausalLM,47.48,14.95,7,4514.272
+4bit-gptq-exllama-v2-fa2,Deci/DeciLM-7B,0.788,0.7406415100097656,1.35,26064.4,pytorch,float16,GPTQ.4bit,FAv2,GPTQ.ExllamaV2,DeciLMForCausalLM,47.45,14.95,7,4514.272
+4bit-gptq-exllama-v1-fa2,Deci/DeciLM-7B,0.784,0.7410007019042969,1.35,26059.466,pytorch,float16,GPTQ.4bit,FAv2,GPTQ.ExllamaV1,DeciLMForCausalLM,47.47,14.95,7,4514.272
+8bit-bnb-fa2,Deci/DeciLM-7B,0.128,0.1201863861083984,8.314,182153.099,pytorch,float16,BnB.8bit,FAv2,No Kernel,DeciLMForCausalLM,7.708,14.95,7,7514.468
+8bit-bnb-eager,Deci/DeciLM-7B,0.125,0.1184933929443359,8.418,186564.949,pytorch,float16,BnB.8bit,Eager,No Kernel,DeciLMForCausalLM,7.601,14.95,7,7514.468
+8bit-bnb-eager,Deci/DeciLM-7B,0.124,0.116764175415039,8.561,180274.661,pytorch,float16,BnB.8bit,Eager,No Kernel,DeciLMForCausalLM,7.513,14.95,7,7514.468
+8bit-bnb-fa2,Deci/DeciLM-7B,0.124,0.1157041091918945,8.629,181059.178,pytorch,float16,BnB.8bit,FAv2,No Kernel,DeciLMForCausalLM,7.424,14.95,7,7514.468
+4bit-bnb-fa2,Deci/DeciLM-7B,1.103,0.0778526229858398,12.778,245016.159,pytorch,float16,BnB.4bit,FAv2,No Kernel,DeciLMForCausalLM,6.037,14.95,7,4884.62
+4bit-bnb-eager,Deci/DeciLM-7B,1.098,0.077623664855957,12.825,245243.747,pytorch,float16,BnB.4bit,Eager,No Kernel,DeciLMForCausalLM,6.018,14.95,7,4884.62
+4bit-bnb-fa2,Deci/DeciLM-7B,1.03,0.0734085121154785,13.589,261126.299,pytorch,float16,BnB.4bit,FAv2,No Kernel,DeciLMForCausalLM,5.667,14.95,7,4884.62
+4bit-bnb-eager,Deci/DeciLM-7B,1.029,0.0732021751403808,13.599,261233.584,pytorch,float16,BnB.4bit,Eager,No Kernel,DeciLMForCausalLM,5.664,14.95,7,4884.62
+4bit-gptq-exllama-v1-eager,Deci/DeciLM-7B,0.196,0.0375622234344482,26.535,680627.521,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,DeciLMForCausalLM,2.566,14.95,7,4373.845
+4bit-gptq-exllama-v1-fa2,Deci/DeciLM-7B,0.196,0.03701318359375,30.249,593325.281,pytorch,float16,GPTQ.4bit,FAv2,GPTQ.ExllamaV1,DeciLMForCausalLM,2.286,14.95,7,4373.845
+4bit-gptq-exllama-v2-eager,Deci/DeciLM-7B,0.197,0.0287876634597778,34.53,676392.858,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,DeciLMForCausalLM,2.007,14.95,7,4373.845
+4bit-gptq-exllama-v2-fa2,Deci/DeciLM-7B,0.197,0.0286717281341552,34.816,676347.671,pytorch,float16,GPTQ.4bit,FAv2,GPTQ.ExllamaV2,DeciLMForCausalLM,2.003,14.95,7,4373.845
+8bit-bnb-eager,mistralai/Mistral-7B-v0.1,0.126,0.1245907669067382,8.013,175667.181,pytorch,float16,BnB.8bit,Eager,No Kernel,MistralForCausalLM,7.983,14.52,7,7600.134
+8bit-bnb-sdpa,mistralai/Mistral-7B-v0.1,0.119,0.1191289596557617,8.374,184107.155,pytorch,float16,BnB.8bit,SDPA,No Kernel,MistralForCausalLM,7.64,14.52,7,7600.003
+4bit-bnb-eager,mistralai/Mistral-7B-v0.1,1.031,0.0760893402099609,13.101,252045.96,pytorch,float16,BnB.4bit,Eager,No Kernel,MistralForCausalLM,5.839,14.52,7,4892.021
+4bit-bnb-sdpa,mistralai/Mistral-7B-v0.1,1.026,0.075542911529541,13.187,253820.787,pytorch,float16,BnB.4bit,SDPA,No Kernel,MistralForCausalLM,5.802,14.52,7,4891.89
+4bit-gptq-exllama-v1-eager,mistralai/Mistral-7B-v0.1,0.202,0.0388831520080566,25.667,510223.456,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,MistralForCausalLM,2.658,14.52,7,4345.861
+4bit-gptq-exllama-v2-eager,mistralai/Mistral-7B-v0.1,0.203,0.0383032321929931,26.017,510351.842,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,MistralForCausalLM,2.625,14.52,7,4345.861
+4bit-gptq-exllama-v2-sdpa,mistralai/Mistral-7B-v0.1,0.196,0.0353102874755859,28.291,548374.187,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,MistralForCausalLM,2.424,14.52,7,4345.73
+4bit-gptq-exllama-v1-sdpa,mistralai/Mistral-7B-v0.1,0.196,0.0340239200592041,29.285,565541.535,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,MistralForCausalLM,2.348,14.52,7,4345.73
+8bit-bnb-eager,TencentARC/Mistral_Pro_8B_v0.1,0.166,0.1630153274536132,6.123,134365.893,pytorch,float16,BnB.8bit,Eager,No Kernel,MistralForCausalLM,10.449,14.2,8,9358.128
+8bit-bnb-sdpa,TencentARC/Mistral_Pro_8B_v0.1,0.157,0.1547769317626953,6.445,141420.987,pytorch,float16,BnB.8bit,SDPA,No Kernel,MistralForCausalLM,9.927,14.2,8,9358.128
+4bit-bnb-eager,TencentARC/Mistral_Pro_8B_v0.1,1.328,0.0969746551513671,10.282,197139.485,pytorch,float16,BnB.4bit,Eager,No Kernel,MistralForCausalLM,7.461,14.2,8,5886.764
+4bit-bnb-sdpa,TencentARC/Mistral_Pro_8B_v0.1,1.321,0.0962927360534668,10.355,198883.474,pytorch,float16,BnB.4bit,SDPA,No Kernel,MistralForCausalLM,7.41,14.2,8,5886.632
+4bit-bnb-eager,TencentARC/Mistral_Pro_8B_v0.1,1.332,0.0961569595336914,10.38,199382.475,pytorch,float16,BnB.4bit,Eager,No Kernel,MistralForCausalLM,7.406,14.2,8,5886.764
+4bit-gptq-exllama-v2-eager,TencentARC/Mistral_Pro_8B_v0.1,0.252,0.045010944366455,22.156,438243.299,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,MistralForCausalLM,3.095,14.2,8,5283.624
+4bit-gptq-exllama-v1-eager,TencentARC/Mistral_Pro_8B_v0.1,0.251,0.0449694080352783,22.213,438911.456,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,MistralForCausalLM,3.089,14.2,8,5283.624
+4bit-gptq-exllama-v2-sdpa,TencentARC/Mistral_Pro_8B_v0.1,0.243,0.0400882873535156,24.907,480702.79,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,MistralForCausalLM,2.77,14.2,8,5283.624
+4bit-gptq-exllama-v1-sdpa,TencentARC/Mistral_Pro_8B_v0.1,0.244,0.0392157592773437,25.446,489065.847,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,MistralForCausalLM,2.72,14.2,8,5283.624
+8bit-bnb-eager,stabilityai/stablelm-2-12b,0.224,0.2027176437377929,4.921,106765.701,pytorch,float16,BnB.8bit,Eager,No Kernel,StableLmForCausalLM,12.991,13.86,12,13438.292
+8bit-bnb-sdpa,stabilityai/stablelm-2-12b,0.218,0.1970931167602539,5.064,111843.839,pytorch,float16,BnB.8bit,SDPA,No Kernel,StableLmForCausalLM,12.647,13.86,12,13437.112
+4bit-bnb-eager,stabilityai/stablelm-2-12b,1.542,0.1298422546386718,7.685,150653.906,pytorch,float16,BnB.4bit,Eager,No Kernel,StableLmForCausalLM,9.73,13.86,12,8872.308
+4bit-bnb-sdpa,stabilityai/stablelm-2-12b,1.539,0.1249733924865722,7.966,153727.918,pytorch,float16,BnB.4bit,SDPA,No Kernel,StableLmForCausalLM,9.447,13.86,12,8872.177
+4bit-gptq-exllama-v2-eager,stabilityai/stablelm-2-12b,0.314,0.0757988471984863,13.179,265941.677,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,StableLmForCausalLM,5.098,13.86,12,8140.423
+4bit-gptq-exllama-v1-eager,stabilityai/stablelm-2-12b,0.314,0.0754859542846679,13.221,265467.521,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,StableLmForCausalLM,5.074,13.86,12,8140.423
+4bit-gptq-exllama-v1-sdpa,stabilityai/stablelm-2-12b,0.306,0.0708064155578613,14.146,283707.365,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,StableLmForCausalLM,4.761,13.86,12,8135.409
+4bit-gptq-exllama-v2-sdpa,stabilityai/stablelm-2-12b,0.306,0.0685148162841796,14.582,289860.878,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,StableLmForCausalLM,4.625,13.86,12,8135.409
+4bit-gptq-exllama-v2-eager,01-ai/Yi-6B,0.662,0.6120278625488281,1.634,31556.864,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,LlamaForCausalLM,39.223,13.6,6,4245.898
+4bit-gptq-exllama-v1-eager,01-ai/Yi-6B,0.66,0.6116809997558594,1.635,31582.094,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,LlamaForCausalLM,39.208,13.6,6,4245.898
+4bit-gptq-exllama-v2-sdpa,01-ai/Yi-6B,0.654,0.6113420104980469,1.636,31585.734,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,LlamaForCausalLM,39.172,13.6,6,4245.767
+4bit-gptq-exllama-v1-sdpa,01-ai/Yi-6B,0.652,0.6103543701171874,1.639,31630.641,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,LlamaForCausalLM,39.112,13.6,6,4245.767
+8bit-bnb-eager,01-ai/Yi-6B,0.123,0.1205838394165039,8.278,181737.295,pytorch,float16,BnB.8bit,Eager,No Kernel,LlamaForCausalLM,7.738,13.6,6,6816.509
+8bit-bnb-eager,01-ai/Yi-6B,0.123,0.1195309791564941,8.352,182487.519,pytorch,float16,BnB.8bit,Eager,No Kernel,LlamaForCausalLM,7.67,13.6,6,6816.507
+8bit-bnb-sdpa,01-ai/Yi-6B,0.119,0.1166991500854492,8.551,187773.852,pytorch,float16,BnB.8bit,SDPA,No Kernel,LlamaForCausalLM,7.49,13.6,6,6816.509
+8bit-bnb-sdpa,01-ai/Yi-6B,0.118,0.115090576171875,8.673,190612.442,pytorch,float16,BnB.8bit,SDPA,No Kernel,LlamaForCausalLM,7.385,13.6,6,6816.507
+4bit-bnb-eager,01-ai/Yi-6B,0.864,0.0640867042541503,15.557,298902.749,pytorch,float16,BnB.4bit,Eager,No Kernel,LlamaForCausalLM,4.916,13.6,6,4535.248
+4bit-bnb-eager,01-ai/Yi-6B,0.854,0.0635015506744384,15.657,300393.962,pytorch,float16,BnB.4bit,Eager,No Kernel,LlamaForCausalLM,4.88,13.6,6,4535.25
+4bit-bnb-sdpa,01-ai/Yi-6B,0.857,0.0636952629089355,15.658,300516.285,pytorch,float16,BnB.4bit,SDPA,No Kernel,LlamaForCausalLM,4.883,13.6,6,4535.117
+4bit-bnb-sdpa,01-ai/Yi-6B,0.853,0.0631367359161376,15.776,303001.199,pytorch,float16,BnB.4bit,SDPA,No Kernel,LlamaForCausalLM,4.844,13.6,6,4535.119
+4bit-gptq-exllama-v1-eager,01-ai/Yi-6B,0.175,0.0320036792755126,31.148,615096.388,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,LlamaForCausalLM,2.197,13.6,6,4197.068
+4bit-gptq-exllama-v2-eager,01-ai/Yi-6B,0.176,0.0311867036819458,31.936,623479.735,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,LlamaForCausalLM,2.15,13.6,6,4197.068
+4bit-gptq-exllama-v2-sdpa,01-ai/Yi-6B,0.169,0.0269891681671142,36.822,718461.517,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,LlamaForCausalLM,1.875,13.6,6,4197.068
+4bit-gptq-exllama-v1-sdpa,01-ai/Yi-6B,0.169,0.0264583520889282,37.662,559463.409,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,LlamaForCausalLM,1.84,13.6,6,4197.068
+8bit-bnb-eager,google/recurrentgemma-9b,0.661,0.1593278732299804,6.27,138534.7,pytorch,float16,BnB.8bit,Eager,No Kernel,RecurrentGemmaForCausalLM,10.694,13.5,9,10341.048
+4bit-bnb-eager,google/recurrentgemma-9b,1.269,0.0983475685119628,10.14,194439.605,pytorch,float16,BnB.4bit,Eager,No Kernel,RecurrentGemmaForCausalLM,7.487,13.5,9,6954.984
+4bit-gptq-exllama-v2-eager,google/recurrentgemma-9b,0.567,0.0569548149108886,17.506,340702.122,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,RecurrentGemmaForCausalLM,4.163,13.5,9,6846.677
+4bit-gptq-exllama-v1-eager,google/recurrentgemma-9b,0.556,0.0558865604400634,17.821,347634.012,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,RecurrentGemmaForCausalLM,4.088,13.5,9,6846.677
+8bit-bnb-eager,meta-llama/Meta-Llama-3-8B,0.131,0.1298194274902343,7.701,169366.608,pytorch,float16,BnB.8bit,Eager,No Kernel,LlamaForCausalLM,8.321,13.41,8,9177.326
+8bit-bnb-sdpa,meta-llama/Meta-Llama-3-8B,0.126,0.1241169471740722,7.948,176683.932,pytorch,float16,BnB.8bit,SDPA,No Kernel,LlamaForCausalLM,7.957,13.41,8,9177.194
+8bit-bnb-eager,meta-llama/Meta-Llama-3-8B,0.126,0.1253232803344726,7.964,177693.428,pytorch,float16,BnB.8bit,Eager,No Kernel,LlamaForCausalLM,8.04,13.41,8,9177.326
+8bit-bnb-sdpa,meta-llama/Meta-Llama-3-8B,0.118,0.118016128540039,8.459,185438.027,pytorch,float16,BnB.8bit,SDPA,No Kernel,LlamaForCausalLM,7.569,13.41,8,9177.194
+4bit-bnb-eager,meta-llama/Meta-Llama-3-8B,1.038,0.0796886367797851,12.51,241438.136,pytorch,float16,BnB.4bit,Eager,No Kernel,LlamaForCausalLM,6.072,13.41,8,6470.131
+4bit-bnb-eager,meta-llama/Meta-Llama-3-8B,1.032,0.0791368293762207,12.583,242600.326,pytorch,float16,BnB.4bit,Eager,No Kernel,LlamaForCausalLM,6.041,13.41,8,6470.131
+4bit-bnb-sdpa,meta-llama/Meta-Llama-3-8B,1.035,0.0788691520690918,12.617,243530.309,pytorch,float16,BnB.4bit,SDPA,No Kernel,LlamaForCausalLM,6.03,13.41,8,6470.0
+4bit-bnb-sdpa,meta-llama/Meta-Llama-3-8B,1.031,0.0783370399475097,12.691,244331.362,pytorch,float16,BnB.4bit,SDPA,No Kernel,LlamaForCausalLM,5.994,13.41,8,6470.0
+4bit-gptq-exllama-v2-eager,meta-llama/Meta-Llama-3-8B,0.207,0.0362048950195312,27.542,534861.811,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,LlamaForCausalLM,2.494,13.41,8,5923.053
+4bit-gptq-exllama-v1-eager,meta-llama/Meta-Llama-3-8B,0.207,0.0357714881896972,27.873,537461.044,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,LlamaForCausalLM,2.468,13.41,8,5923.053
+4bit-gptq-exllama-v2-eager,meta-llama/Meta-Llama-3-8B,0.208,0.0346819038391113,28.752,549839.946,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,LlamaForCausalLM,2.398,13.41,8,5923.053
+4bit-gptq-exllama-v1-eager,meta-llama/Meta-Llama-3-8B,0.207,0.0341001930236816,29.229,564410.202,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,LlamaForCausalLM,2.36,13.41,8,5923.053
+4bit-gptq-exllama-v1-sdpa,meta-llama/Meta-Llama-3-8B,0.199,0.0315527353286743,31.639,611664.082,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,LlamaForCausalLM,2.189,13.41,8,5922.922
+4bit-gptq-exllama-v2-sdpa,meta-llama/Meta-Llama-3-8B,0.199,0.0311224794387817,31.973,617485.13,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,LlamaForCausalLM,2.167,13.41,8,5922.922
+4bit-gptq-exllama-v1-sdpa,meta-llama/Meta-Llama-3-8B,0.2,0.030004991531372,33.262,640596.548,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,LlamaForCausalLM,2.096,13.41,8,5922.922
+4bit-gptq-exllama-v2-sdpa,meta-llama/Meta-Llama-3-8B,0.2,0.0297962074279785,33.483,651295.635,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,LlamaForCausalLM,2.081,13.41,8,5922.922
+4bit-bnb-eager,Qwen/Qwen1.5-MoE-A2.7B,0.802,0.5970689392089843,1.675,38258.734,pytorch,float16,BnB.4bit,Eager,No Kernel,Qwen2MoeForCausalLM,38.441,12.42,14,9597.899
+4bit-bnb-sdpa,Qwen/Qwen1.5-MoE-A2.7B,0.803,0.5958622131347656,1.676,38503.69,pytorch,float16,BnB.4bit,SDPA,No Kernel,Qwen2MoeForCausalLM,38.406,12.42,14,9597.899
+4bit-bnb-eager,Qwen/Qwen1.5-MoE-A2.7B,0.792,0.5825333557128907,1.715,40395.581,pytorch,float16,BnB.4bit,Eager,No Kernel,Qwen2MoeForCausalLM,37.51,12.42,14,9597.901
+4bit-bnb-sdpa,Qwen/Qwen1.5-MoE-A2.7B,0.785,0.5778168029785156,1.729,40081.627,pytorch,float16,BnB.4bit,SDPA,No Kernel,Qwen2MoeForCausalLM,37.244,12.42,14,9597.901
+8bit-bnb-eager,Qwen/Qwen1.5-4B,0.158,0.1523783416748046,6.551,149705.437,pytorch,float16,BnB.8bit,Eager,No Kernel,Qwen2ForCausalLM,9.775,11.29,3,5755.129
+8bit-bnb-eager,Qwen/Qwen1.5-4B,0.154,0.1488216857910156,6.704,148400.596,pytorch,float16,BnB.8bit,Eager,No Kernel,Qwen2ForCausalLM,9.558,11.29,3,5755.127
+8bit-bnb-sdpa,Qwen/Qwen1.5-4B,0.152,0.1477868194580078,6.756,153946.823,pytorch,float16,BnB.8bit,SDPA,No Kernel,Qwen2ForCausalLM,9.48,11.29,3,5755.129
+8bit-bnb-sdpa,Qwen/Qwen1.5-4B,0.147,0.1422651824951172,7.017,155535.368,pytorch,float16,BnB.8bit,SDPA,No Kernel,Qwen2ForCausalLM,9.126,11.29,3,5755.127
+4bit-bnb-eager,Qwen/Qwen1.5-4B,0.459,0.0743100662231445,13.424,278689.223,pytorch,float16,BnB.4bit,Eager,No Kernel,Qwen2ForCausalLM,5.145,11.29,3,4385.218
+4bit-bnb-eager,Qwen/Qwen1.5-4B,0.484,0.0706961288452148,14.111,280519.712,pytorch,float16,BnB.4bit,Eager,No Kernel,Qwen2ForCausalLM,4.947,11.29,3,4385.216
+4bit-bnb-sdpa,Qwen/Qwen1.5-4B,0.455,0.0681517448425293,14.647,302772.261,pytorch,float16,BnB.4bit,SDPA,No Kernel,Qwen2ForCausalLM,4.757,11.29,3,4385.218
+4bit-bnb-sdpa,Qwen/Qwen1.5-4B,0.479,0.0665532646179199,14.993,295153.004,pytorch,float16,BnB.4bit,SDPA,No Kernel,Qwen2ForCausalLM,4.677,11.29,3,4385.216
+4bit-gptq-exllama-v1-eager,Qwen/Qwen1.5-4B,0.116,0.0414198551177978,24.1,507791.346,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Qwen2ForCausalLM,2.726,11.29,3,4305.06
+4bit-gptq-exllama-v2-eager,Qwen/Qwen1.5-4B,0.115,0.0403544006347656,24.752,520268.213,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Qwen2ForCausalLM,2.662,11.29,3,4305.06
+4bit-gptq-exllama-v2-eager,Qwen/Qwen1.5-4B,0.115,0.040313455581665,24.76,531688.533,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Qwen2ForCausalLM,2.659,11.29,3,4305.06
+4bit-gptq-exllama-v1-eager,Qwen/Qwen1.5-4B,0.114,0.0402235202789306,24.783,519742.09,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Qwen2ForCausalLM,2.655,11.29,3,4305.06
+4bit-gptq-exllama-v2-sdpa,Qwen/Qwen1.5-4B,0.11,0.034897647857666,28.553,587108.808,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,Qwen2ForCausalLM,2.312,11.29,3,4305.06
+4bit-gptq-exllama-v1-sdpa,Qwen/Qwen1.5-4B,0.109,0.0345096645355224,28.881,603088.084,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,Qwen2ForCausalLM,2.291,11.29,3,4305.06
+4bit-gptq-exllama-v2-sdpa,Qwen/Qwen1.5-4B,0.109,0.0345525913238525,28.892,608826.219,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,Qwen2ForCausalLM,2.289,11.29,3,4305.06
+4bit-gptq-exllama-v1-sdpa,Qwen/Qwen1.5-4B,0.11,0.0340935363769531,29.223,599406.234,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,Qwen2ForCausalLM,2.263,11.29,3,4305.06
+8bit-bnb-eager,meta-llama/Llama-2-13b-hf,0.191,0.1482891387939453,6.733,143874.925,pytorch,float16,BnB.8bit,Eager,No Kernel,LlamaForCausalLM,9.544,10.99,13,13852.183
+8bit-bnb-sdpa,meta-llama/Llama-2-13b-hf,0.179,0.1397464599609374,7.144,149344.85,pytorch,float16,BnB.8bit,SDPA,No Kernel,LlamaForCausalLM,8.998,10.99,13,13856.653
+4bit-bnb-eager,meta-llama/Llama-2-13b-hf,1.776,0.132398681640625,7.557,145561.199,pytorch,float16,BnB.4bit,Eager,No Kernel,LlamaForCausalLM,10.117,10.99,13,8500.635
+4bit-bnb-sdpa,meta-llama/Llama-2-13b-hf,1.766,0.1318306045532226,7.583,146085.194,pytorch,float16,BnB.4bit,SDPA,No Kernel,LlamaForCausalLM,10.076,10.99,13,8500.504
+4bit-gptq-exllama-v2-eager,meta-llama/Llama-2-13b-hf,0.357,0.0413520317077636,24.184,465225.739,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,LlamaForCausalLM,2.963,10.99,13,7759.281
+4bit-gptq-exllama-v1-eager,meta-llama/Llama-2-13b-hf,0.356,0.041191535949707,24.261,466130.896,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,LlamaForCausalLM,2.954,10.99,13,7759.281
+4bit-gptq-exllama-v1-sdpa,meta-llama/Llama-2-13b-hf,0.345,0.0406922397613525,24.545,472895.157,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,LlamaForCausalLM,2.912,10.99,13,7758.594
+4bit-gptq-exllama-v2-sdpa,meta-llama/Llama-2-13b-hf,0.345,0.0406973609924316,24.549,472933.869,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,LlamaForCausalLM,2.91,10.99,13,7758.594
+8bit-bnb-eager,google/gemma-2-2b,0.131,0.1263576507568359,7.9,183475.316,pytorch,float16,BnB.8bit,Eager,No Kernel,Gemma2ForCausalLM,8.104,10.26,2,3284.028
+8bit-bnb-sdpa,google/gemma-2-2b,0.124,0.1215631828308105,8.217,189345.003,pytorch,float16,BnB.8bit,SDPA,No Kernel,Gemma2ForCausalLM,7.816,10.26,2,3284.028
+4bit-bnb-eager,google/gemma-2-2b,0.308,0.0711557922363281,14.01,304107.729,pytorch,float16,BnB.4bit,Eager,No Kernel,Gemma2ForCausalLM,4.797,10.26,2,2559.606
+4bit-bnb-sdpa,google/gemma-2-2b,0.308,0.0690503997802734,14.444,312854.463,pytorch,float16,BnB.4bit,SDPA,No Kernel,Gemma2ForCausalLM,4.669,10.26,2,2559.606
+torchao-int4wo-128-sdpa,google/gemma-2-2b,0.366,0.0507944946289062,19.652,391156.592,pytorch,bfloat16,torchao.4bit,SDPA,No Kernel,Gemma2ForCausalLM,3.572,10.26,2,5302.261
+torchao-int4wo-128-eager,google/gemma-2-2b,0.363,0.0481700477600097,20.703,418164.208,pytorch,bfloat16,torchao.4bit,Eager,No Kernel,Gemma2ForCausalLM,3.404,10.26,2,5293.214
+4bit-gptq-exllama-v2-eager,google/gemma-2-2b,0.076,0.0476095523834228,20.965,466142.999,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Gemma2ForCausalLM,3.078,10.26,2,2393.605
+4bit-gptq-exllama-v1-eager,google/gemma-2-2b,0.076,0.0455088634490966,21.924,483849.178,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Gemma2ForCausalLM,2.947,10.26,2,2393.605
+4bit-gptq-exllama-v2-sdpa,google/gemma-2-2b,0.076,0.0429438877105712,23.247,511562.353,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,Gemma2ForCausalLM,2.785,10.26,2,2393.605
+4bit-gptq-exllama-v1-sdpa,google/gemma-2-2b,0.076,0.0428142395019531,23.306,512754.696,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,Gemma2ForCausalLM,2.776,10.26,2,2393.605
+8bit-bnb-eager,google/gemma-2-2b,0.131,0.1263576507568359,7.9,183475.316,pytorch,float16,BnB.8bit,Eager,No Kernel,InternLM2ForCausalLM,8.104,10.13,2,3284.028
+8bit-bnb-sdpa,google/gemma-2-2b,0.124,0.1215631828308105,8.217,189345.003,pytorch,float16,BnB.8bit,SDPA,No Kernel,InternLM2ForCausalLM,7.816,10.13,2,3284.028
+4bit-bnb-eager,google/gemma-2-2b,0.308,0.0711557922363281,14.01,304107.729,pytorch,float16,BnB.4bit,Eager,No Kernel,InternLM2ForCausalLM,4.797,10.13,2,2559.606
+4bit-bnb-sdpa,google/gemma-2-2b,0.308,0.0690503997802734,14.444,312854.463,pytorch,float16,BnB.4bit,SDPA,No Kernel,InternLM2ForCausalLM,4.669,10.13,2,2559.606
+torchao-int4wo-128-sdpa,google/gemma-2-2b,0.366,0.0507944946289062,19.652,391156.592,pytorch,bfloat16,torchao.4bit,SDPA,No Kernel,InternLM2ForCausalLM,3.572,10.13,2,5302.261
+torchao-int4wo-128-eager,google/gemma-2-2b,0.363,0.0481700477600097,20.703,418164.208,pytorch,bfloat16,torchao.4bit,Eager,No Kernel,InternLM2ForCausalLM,3.404,10.13,2,5293.214
+4bit-gptq-exllama-v2-eager,google/gemma-2-2b,0.076,0.0476095523834228,20.965,466142.999,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,InternLM2ForCausalLM,3.078,10.13,2,2393.605
+4bit-gptq-exllama-v1-eager,google/gemma-2-2b,0.076,0.0455088634490966,21.924,483849.178,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,InternLM2ForCausalLM,2.947,10.13,2,2393.605
+4bit-gptq-exllama-v2-sdpa,google/gemma-2-2b,0.076,0.0429438877105712,23.247,511562.353,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,InternLM2ForCausalLM,2.785,10.13,2,2393.605
+4bit-gptq-exllama-v1-sdpa,google/gemma-2-2b,0.076,0.0428142395019531,23.306,512754.696,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,InternLM2ForCausalLM,2.776,10.13,2,2393.605
+8bit-bnb-eager,huggyllama/llama-13b,0.191,0.1491815032958984,6.68,139950.349,pytorch,float16,BnB.8bit,Eager,No Kernel,LlamaForCausalLM,9.613,9.25,13,13852.183
+8bit-bnb-sdpa,huggyllama/llama-13b,0.179,0.1451786270141601,6.876,144871.347,pytorch,float16,BnB.8bit,SDPA,No Kernel,LlamaForCausalLM,9.34,9.25,13,13856.653
+4bit-bnb-eager,huggyllama/llama-13b,1.777,0.1327750244140625,7.529,144860.128,pytorch,float16,BnB.4bit,Eager,No Kernel,LlamaForCausalLM,10.145,9.25,13,8500.635
+4bit-bnb-sdpa,huggyllama/llama-13b,1.767,0.1320175476074218,7.574,145951.5,pytorch,float16,BnB.4bit,SDPA,No Kernel,LlamaForCausalLM,10.088,9.25,13,8500.504
+4bit-gptq-exllama-v2-eager,huggyllama/llama-13b,0.36,0.0417926559448242,23.926,460444.003,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,LlamaForCausalLM,2.993,9.25,13,7759.281
+4bit-gptq-exllama-v1-eager,huggyllama/llama-13b,0.359,0.0416208324432373,24.011,460852.54,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,LlamaForCausalLM,2.983,9.25,13,7759.281
+4bit-gptq-exllama-v2-sdpa,huggyllama/llama-13b,0.348,0.0411740646362304,24.279,466429.567,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,LlamaForCausalLM,2.942,9.25,13,7758.594
+4bit-gptq-exllama-v1-sdpa,huggyllama/llama-13b,0.348,0.0411330070495605,24.304,467182.872,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,LlamaForCausalLM,2.94,9.25,13,7758.594
+8bit-bnb-eager,Qwen/Qwen1.5-1.8B,0.097,0.0931738243103027,10.718,246671.572,pytorch,float16,BnB.8bit,Eager,No Kernel,Qwen2ForCausalLM,5.977,9.12,1,3158.453
+8bit-bnb-eager,Qwen/Qwen1.5-1.8B,0.094,0.0902400779724121,11.055,248365.167,pytorch,float16,BnB.8bit,Eager,No Kernel,Qwen2ForCausalLM,5.79,9.12,1,3158.451
+8bit-bnb-sdpa,Qwen/Qwen1.5-1.8B,0.092,0.0884138870239257,11.301,259289.658,pytorch,float16,BnB.8bit,SDPA,No Kernel,Qwen2ForCausalLM,5.676,9.12,1,3158.453
+8bit-bnb-sdpa,Qwen/Qwen1.5-1.8B,0.091,0.0876114234924316,11.395,253601.932,pytorch,float16,BnB.8bit,SDPA,No Kernel,Qwen2ForCausalLM,5.625,9.12,1,3158.451
+4bit-bnb-eager,Qwen/Qwen1.5-1.8B,0.197,0.0455329608917236,21.899,470200.211,pytorch,float16,BnB.4bit,Eager,No Kernel,Qwen2ForCausalLM,3.071,9.12,1,2642.303
+4bit-bnb-eager,Qwen/Qwen1.5-1.8B,0.207,0.0439946231842041,22.663,471646.961,pytorch,float16,BnB.4bit,Eager,No Kernel,Qwen2ForCausalLM,2.986,9.12,1,2642.301
+4bit-bnb-sdpa,Qwen/Qwen1.5-1.8B,0.194,0.0422557296752929,23.581,506603.904,pytorch,float16,BnB.4bit,SDPA,No Kernel,Qwen2ForCausalLM,2.863,9.12,1,2642.303
+4bit-bnb-sdpa,Qwen/Qwen1.5-1.8B,0.205,0.04123801612854,24.084,504496.673,pytorch,float16,BnB.4bit,SDPA,No Kernel,Qwen2ForCausalLM,2.805,9.12,1,2642.301
+4bit-gptq-exllama-v1-eager,Qwen/Qwen1.5-1.8B,0.051,0.0250070400238037,36.642,863310.211,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Qwen2ForCausalLM,1.632,9.12,1,2607.611
+4bit-gptq-exllama-v2-eager,Qwen/Qwen1.5-1.8B,0.051,0.0255394554138183,38.995,833124.7,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Qwen2ForCausalLM,1.668,9.12,1,2607.611
+4bit-gptq-exllama-v1-eager,Qwen/Qwen1.5-1.8B,0.051,0.0251966400146484,39.571,865387.489,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Qwen2ForCausalLM,1.642,9.12,1,2607.611
+4bit-gptq-exllama-v2-eager,Qwen/Qwen1.5-1.8B,0.051,0.0245062246322631,40.651,879031.792,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Qwen2ForCausalLM,1.6,9.12,1,2607.611
+4bit-gptq-exllama-v2-sdpa,Qwen/Qwen1.5-1.8B,0.048,0.0217524166107177,45.703,984760.15,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,Qwen2ForCausalLM,1.421,9.12,1,2607.611
+4bit-gptq-exllama-v1-sdpa,Qwen/Qwen1.5-1.8B,0.048,0.0217359523773193,45.965,990816.55,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,Qwen2ForCausalLM,1.421,9.12,1,2607.611
+4bit-gptq-exllama-v1-sdpa,Qwen/Qwen1.5-1.8B,0.048,0.0211155996322631,47.143,1009135.618,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,Qwen2ForCausalLM,1.384,9.12,1,2607.611
+4bit-gptq-exllama-v2-sdpa,Qwen/Qwen1.5-1.8B,0.048,0.0210490398406982,47.272,1004971.719,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,Qwen2ForCausalLM,1.379,9.12,1,2607.611
+8bit-bnb-eager,meta-llama/Llama-2-7b-hf,0.118,0.1165189628601074,8.548,188225.031,pytorch,float16,BnB.8bit,Eager,No Kernel,LlamaForCausalLM,7.47,8.72,6,7289.692
+8bit-bnb-sdpa,meta-llama/Llama-2-7b-hf,0.112,0.1117541427612304,8.925,195969.476,pytorch,float16,BnB.8bit,SDPA,No Kernel,LlamaForCausalLM,7.186,8.72,6,7289.561
+4bit-bnb-eager,meta-llama/Llama-2-7b-hf,0.961,0.0712006568908691,14.005,269639.333,pytorch,float16,BnB.4bit,Eager,No Kernel,LlamaForCausalLM,5.457,8.72,6,4656.881
+4bit-bnb-sdpa,meta-llama/Llama-2-7b-hf,0.956,0.0706494407653808,14.108,272165.968,pytorch,float16,BnB.4bit,SDPA,No Kernel,LlamaForCausalLM,5.422,8.72,6,4656.75
+4bit-gptq-exllama-v2-eager,meta-llama/Llama-2-7b-hf,0.198,0.0314195203781128,31.741,612096.436,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,LlamaForCausalLM,2.183,8.72,6,4213.085
+4bit-gptq-exllama-v1-eager,meta-llama/Llama-2-7b-hf,0.198,0.0308530721664428,32.289,631739.129,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,LlamaForCausalLM,2.151,8.72,6,4213.085
+4bit-gptq-exllama-v2-eager,meta-llama/Llama-2-7b-hf,0.201,0.0296673278808593,33.573,648616.001,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,LlamaForCausalLM,2.074,8.72,6,4213.082
+4bit-gptq-exllama-v1-eager,meta-llama/Llama-2-7b-hf,0.199,0.0284753913879394,35.036,681842.074,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,LlamaForCausalLM,1.993,8.72,6,4213.082
+4bit-gptq-exllama-v1-sdpa,meta-llama/Llama-2-7b-hf,0.191,0.0259661283493042,38.433,748565.347,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,LlamaForCausalLM,1.835,8.72,6,4213.084
+4bit-gptq-exllama-v1-sdpa,meta-llama/Llama-2-7b-hf,0.192,0.025645055770874,39.0,758131.902,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,LlamaForCausalLM,1.807,8.72,6,4213.081
+4bit-gptq-exllama-v2-sdpa,meta-llama/Llama-2-7b-hf,0.193,0.025442943572998,39.328,760626.531,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,LlamaForCausalLM,1.793,8.72,6,4213.081
+4bit-gptq-exllama-v2-sdpa,meta-llama/Llama-2-7b-hf,0.191,0.0252558717727661,39.429,764710.031,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,LlamaForCausalLM,1.786,8.72,6,4213.084
+8bit-bnb-eager,google/gemma-2b,0.078,0.0726072959899902,13.722,305450.19,pytorch,float16,BnB.8bit,Eager,No Kernel,GemmaForCausalLM,4.664,7.31,2,3441.954
+8bit-bnb-sdpa,google/gemma-2b,0.076,0.070542064666748,14.146,316333.904,pytorch,float16,BnB.8bit,SDPA,No Kernel,GemmaForCausalLM,4.532,7.31,2,3441.954
+4bit-bnb-eager,google/gemma-2b,0.292,0.0378747692108154,26.338,529801.678,pytorch,float16,BnB.4bit,Eager,No Kernel,GemmaForCausalLM,2.685,7.31,2,2571.09
+4bit-bnb-sdpa,google/gemma-2b,0.291,0.0352123832702636,28.305,562392.898,pytorch,float16,BnB.4bit,SDPA,No Kernel,GemmaForCausalLM,2.515,7.31,2,2571.09
+4bit-gptq-exllama-v2-eager,google/gemma-2b,0.066,0.0260018081665039,38.349,794851.036,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GemmaForCausalLM,1.708,7.31,2,2190.266
+4bit-gptq-exllama-v1-eager,google/gemma-2b,0.066,0.0256962566375732,38.804,797819.65,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GemmaForCausalLM,1.693,7.31,2,2190.266
+4bit-gptq-exllama-v1-sdpa,google/gemma-2b,0.065,0.0234336643218994,42.485,871295.302,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GemmaForCausalLM,1.541,7.31,2,2190.135
+4bit-gptq-exllama-v2-sdpa,google/gemma-2b,0.065,0.0228967847824096,43.551,884657.564,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GemmaForCausalLM,1.511,7.31,2,2190.135
+8bit-bnb-eager,stabilityai/stablelm-3b-4e1t,0.114,0.1143236007690429,8.727,201264.495,pytorch,float16,BnB.8bit,Eager,No Kernel,StableLmForCausalLM,7.33,7.26,2,3181.191
+8bit-bnb-sdpa,stabilityai/stablelm-3b-4e1t,0.11,0.1101321449279785,9.064,209683.923,pytorch,float16,BnB.8bit,SDPA,No Kernel,StableLmForCausalLM,7.061,7.26,2,3180.012
+4bit-bnb-eager,stabilityai/stablelm-3b-4e1t,0.351,0.0549170398712158,18.126,380149.316,pytorch,float16,BnB.4bit,Eager,No Kernel,StableLmForCausalLM,3.817,7.26,2,2178.25
+4bit-bnb-sdpa,stabilityai/stablelm-3b-4e1t,0.345,0.0495904483795166,20.089,419950.71,pytorch,float16,BnB.4bit,SDPA,No Kernel,StableLmForCausalLM,3.481,7.26,2,2177.463
+4bit-gptq-exllama-v1-eager,stabilityai/stablelm-3b-4e1t,0.084,0.0271462392807006,36.884,781164.441,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,StableLmForCausalLM,1.788,7.26,2,2023.143
+4bit-gptq-exllama-v2-eager,stabilityai/stablelm-3b-4e1t,0.084,0.0264153594970703,37.879,817592.505,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,StableLmForCausalLM,1.749,7.26,2,2023.143
+4bit-gptq-exllama-v2-sdpa,stabilityai/stablelm-3b-4e1t,0.076,0.0216735038757324,46.099,956858.344,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,StableLmForCausalLM,1.444,7.26,2,2015.148
+4bit-gptq-exllama-v1-sdpa,stabilityai/stablelm-3b-4e1t,0.076,0.0211671838760375,47.025,966628.024,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,StableLmForCausalLM,1.412,7.26,2,2015.148
+8bit-bnb-eager,Qwen/Qwen2-0.5B,0.096,0.0943755531311035,10.573,245444.821,pytorch,float16,BnB.8bit,Eager,No Kernel,Qwen2ForCausalLM,6.049,7.06,0,661.239
+8bit-bnb-sdpa,Qwen/Qwen2-0.5B,0.094,0.0922289123535156,10.825,252893.436,pytorch,float16,BnB.8bit,SDPA,No Kernel,Qwen2ForCausalLM,5.91,7.06,0,661.108
+8bit-bnb-eager,microsoft/phi-1_5,0.077,0.077292064666748,12.908,300962.782,pytorch,float16,BnB.8bit,Eager,No Kernel,PhiForCausalLM,4.955,7.06,1,1717.705
+8bit-bnb-sdpa,microsoft/phi-1_5,0.073,0.0733603820800781,13.593,312748.115,pytorch,float16,BnB.8bit,SDPA,No Kernel,PhiForCausalLM,4.706,7.06,1,1714.824
+4bit-bnb-eager,Qwen/Qwen2-0.5B,0.067,0.0495531845092773,20.139,470631.327,pytorch,float16,BnB.4bit,Eager,No Kernel,Qwen2ForCausalLM,3.195,7.06,0,521.709
+4bit-bnb-sdpa,Qwen/Qwen2-0.5B,0.064,0.0458627033233642,21.755,495684.927,pytorch,float16,BnB.4bit,SDPA,No Kernel,Qwen2ForCausalLM,2.958,7.06,0,521.577
+4bit-bnb-eager,microsoft/phi-1_5,0.193,0.0429195518493652,23.305,509406.473,pytorch,float16,BnB.4bit,Eager,No Kernel,PhiForCausalLM,2.903,7.06,1,1276.664
+4bit-bnb-sdpa,microsoft/phi-1_5,0.184,0.0385493278503418,25.859,559486.462,pytorch,float16,BnB.4bit,SDPA,No Kernel,PhiForCausalLM,2.619,7.06,1,1276.533
+4bit-gptq-exllama-v2-eager,Qwen/Qwen2-0.5B,0.03,0.0244970397949218,40.645,921850.729,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Qwen2ForCausalLM,1.581,7.06,0,490.53
+4bit-gptq-exllama-v1-eager,Qwen/Qwen2-0.5B,0.029,0.024221471786499,41.09,932675.675,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Qwen2ForCausalLM,1.559,7.06,0,490.53
+4bit-gptq-exllama-v2-eager,microsoft/phi-1_5,0.056,0.0234496965408325,42.485,930130.23,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,PhiForCausalLM,1.542,7.06,1,1170.873
+4bit-gptq-exllama-v1-eager,microsoft/phi-1_5,0.056,0.0230644006729126,43.159,958092.714,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,PhiForCausalLM,1.513,7.06,1,1170.873
+4bit-gptq-exllama-v1-sdpa,Qwen/Qwen2-0.5B,0.026,0.0213613758087158,46.631,1020546.625,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,Qwen2ForCausalLM,1.377,7.06,0,489.547
+4bit-gptq-exllama-v2-sdpa,Qwen/Qwen2-0.5B,0.026,0.0211697759628295,46.787,1048524.577,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,Qwen2ForCausalLM,1.368,7.06,0,489.547
+4bit-gptq-exllama-v2-sdpa,microsoft/phi-1_5,0.046,0.0190466718673706,52.051,1150190.481,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,PhiForCausalLM,1.251,7.06,1,1163.402
+4bit-gptq-exllama-v1-sdpa,microsoft/phi-1_5,0.046,0.0191222076416015,52.353,1136112.637,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,PhiForCausalLM,1.25,7.06,1,1163.402
+8bit-bnb-eager,google/recurrentgemma-2b,0.43,0.1032290077209472,9.67,217267.939,pytorch,float16,BnB.8bit,Eager,No Kernel,RecurrentGemmaForCausalLM,6.954,6.94,2,3823.073
+4bit-bnb-eager,google/recurrentgemma-2b,0.439,0.0590927696228027,16.89,357252.636,pytorch,float16,BnB.4bit,Eager,No Kernel,RecurrentGemmaForCausalLM,4.173,6.94,2,2965.807
+4bit-gptq-exllama-v2-eager,google/recurrentgemma-2b,0.383,0.0379085102081298,26.283,550441.934,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,RecurrentGemmaForCausalLM,2.775,6.94,2,3034.871
+4bit-gptq-exllama-v1-eager,google/recurrentgemma-2b,0.377,0.0379033603668212,26.302,558406.319,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,RecurrentGemmaForCausalLM,2.77,6.94,2,3034.871
+4bit-gptq-exllama-v2-eager,EleutherAI/gpt-j-6b,0.667,0.6221973571777344,1.606,31066.343,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTJForCausalLM,39.859,6.55,6,4530.329
+4bit-gptq-exllama-v1-eager,EleutherAI/gpt-j-6b,0.667,0.6223991088867188,1.606,31070.868,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTJForCausalLM,39.879,6.55,6,4530.329
+8bit-bnb-eager,EleutherAI/gpt-j-6b,0.117,0.1020364303588867,9.781,212392.894,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTJForCausalLM,6.552,6.55,6,6910.273
+8bit-bnb-eager,EleutherAI/gpt-j-6b,0.118,0.0975572967529296,10.149,214393.661,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTJForCausalLM,6.277,6.55,6,6910.273
+4bit-bnb-eager,EleutherAI/gpt-j-6b,0.929,0.0739363861083984,13.486,258456.394,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTJForCausalLM,5.606,6.55,6,4693.317
+4bit-bnb-eager,EleutherAI/gpt-j-6b,0.857,0.0716040649414062,13.92,272304.343,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTJForCausalLM,5.382,6.55,6,4693.319
+4bit-gptq-exllama-v2-eager,EleutherAI/gpt-j-6b,0.179,0.04490500831604,22.201,451403.716,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTJForCausalLM,3.014,6.55,6,4335.693
+4bit-gptq-exllama-v1-eager,EleutherAI/gpt-j-6b,0.179,0.0339762706756591,28.017,574983.588,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTJForCausalLM,2.323,6.55,6,4335.693
+8bit-bnb-eager,openai-community/gpt2,0.032,0.0303747520446777,32.845,790253.708,pytorch,float16,BnB.8bit,Eager,No Kernel,GPT2LMHeadModel,1.945,6.51,0,257.385
+8bit-bnb-eager,openai-community/gpt2,0.031,0.0289664793014526,34.361,829090.97,pytorch,float16,BnB.8bit,Eager,No Kernel,GPT2LMHeadModel,1.862,6.51,0,258.172
+8bit-bnb-sdpa,openai-community/gpt2,0.029,0.027083888053894,36.861,864667.945,pytorch,float16,BnB.8bit,SDPA,No Kernel,GPT2LMHeadModel,1.739,6.51,0,257.582
+8bit-bnb-sdpa,openai-community/gpt2,0.028,0.0260837440490722,38.231,890151.885,pytorch,float16,BnB.8bit,SDPA,No Kernel,GPT2LMHeadModel,1.677,6.51,0,257.582
+4bit-bnb-eager,openai-community/gpt2,0.023,0.0173355998992919,57.473,1369464.853,pytorch,float16,BnB.4bit,Eager,No Kernel,GPT2LMHeadModel,1.117,6.51,0,216.249
+4bit-bnb-eager,openai-community/gpt2,0.023,0.0167402553558349,59.363,1403623.358,pytorch,float16,BnB.4bit,Eager,No Kernel,GPT2LMHeadModel,1.083,6.51,0,216.249
+4bit-bnb-sdpa,openai-community/gpt2,0.021,0.0149256324768066,66.784,1573853.511,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPT2LMHeadModel,0.968,6.51,0,216.249
+4bit-bnb-sdpa,openai-community/gpt2,0.02,0.0140594244003295,70.728,1659621.229,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPT2LMHeadModel,0.911,6.51,0,216.249
+torchao-int4wo-128-sdpa,openai-community/gpt2,0.025,0.0098612155914306,100.902,2251249.667,pytorch,bfloat16,torchao.4bit,SDPA,No Kernel,GPT2LMHeadModel,0.648,6.51,0,319.411
+4bit-gptq-exllama-v2-eager,openai-community/gpt2,0.013,0.0093684797286987,106.374,2536004.286,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPT2LMHeadModel,0.604,6.51,0,216.903
+torchao-int4wo-128-eager,openai-community/gpt2,0.024,0.0092364797592163,107.726,2445553.823,pytorch,bfloat16,torchao.4bit,Eager,No Kernel,GPT2LMHeadModel,0.608,6.51,0,319.411
+4bit-gptq-exllama-v2-eager,openai-community/gpt2,0.012,0.0091708803176879,108.297,2566279.153,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPT2LMHeadModel,0.593,6.51,0,216.903
+4bit-gptq-exllama-v1-eager,openai-community/gpt2,0.012,0.0090918722152709,109.355,2615568.761,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPT2LMHeadModel,0.588,6.51,0,216.903
+4bit-gptq-exllama-v1-eager,openai-community/gpt2,0.012,0.0089808797836303,110.469,2628588.577,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPT2LMHeadModel,0.58,6.51,0,216.903
+4bit-gptq-exllama-v1-sdpa,openai-community/gpt2,0.01,0.0067303681373596,147.725,3477622.108,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPT2LMHeadModel,0.436,6.51,0,216.903
+4bit-gptq-exllama-v2-sdpa,openai-community/gpt2,0.01,0.00669496011734,148.61,3508136.127,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPT2LMHeadModel,0.434,6.51,0,216.903
+4bit-gptq-exllama-v1-sdpa,openai-community/gpt2,0.01,0.0065746879577636,151.372,3528443.806,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPT2LMHeadModel,0.425,6.51,0,216.903
+4bit-gptq-exllama-v2-sdpa,openai-community/gpt2,0.009,0.0065442719459533,151.813,3596003.453,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPT2LMHeadModel,0.423,6.51,0,216.903
+8bit-bnb-eager,huggyllama/llama-7b,0.121,0.1204290428161621,8.284,181181.46,pytorch,float16,BnB.8bit,Eager,No Kernel,LlamaForCausalLM,7.719,6.39,6,7289.692
+8bit-bnb-sdpa,huggyllama/llama-7b,0.115,0.114698673248291,8.699,191981.109,pytorch,float16,BnB.8bit,SDPA,No Kernel,LlamaForCausalLM,7.354,6.39,6,7289.561
+4bit-bnb-eager,huggyllama/llama-7b,0.96,0.0716275672912597,13.919,268604.328,pytorch,float16,BnB.4bit,Eager,No Kernel,LlamaForCausalLM,5.486,6.39,6,4656.881
+4bit-bnb-sdpa,huggyllama/llama-7b,0.956,0.0711269569396972,14.017,270461.918,pytorch,float16,BnB.4bit,SDPA,No Kernel,LlamaForCausalLM,5.452,6.39,6,4656.75
+4bit-gptq-exllama-v1-eager,huggyllama/llama-7b,0.201,0.0308430881500244,32.33,624560.61,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,LlamaForCausalLM,2.149,6.39,6,4213.085
+4bit-gptq-exllama-v2-eager,huggyllama/llama-7b,0.202,0.0306734399795532,32.476,629569.299,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,LlamaForCausalLM,2.138,6.39,6,4213.085
+4bit-gptq-exllama-v2-sdpa,huggyllama/llama-7b,0.193,0.0256387205123901,38.861,756045.936,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,LlamaForCausalLM,1.808,6.39,6,4213.084
+4bit-gptq-exllama-v1-sdpa,huggyllama/llama-7b,0.192,0.0255046234130859,39.014,749934.643,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,LlamaForCausalLM,1.805,6.39,6,4213.084
+4bit-gptq-exllama-v2-eager,EleutherAI/gpt-neo-2.7B,0.322,0.2823446197509766,3.542,68363.767,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoForCausalLM,18.112,6.34,2,2078.022
+4bit-gptq-exllama-v1-eager,EleutherAI/gpt-neo-2.7B,0.321,0.2817473449707031,3.551,68417.376,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoForCausalLM,18.08,6.34,2,2078.022
+8bit-bnb-eager,EleutherAI/gpt-neo-2.7B,0.106,0.1012408332824707,9.847,225901.655,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTNeoForCausalLM,6.509,6.34,2,3216.659
+8bit-bnb-eager,EleutherAI/gpt-neo-2.7B,0.103,0.0982900161743164,10.159,222761.36,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTNeoForCausalLM,6.308,6.34,2,3216.658
+4bit-bnb-eager,EleutherAI/gpt-neo-2.7B,0.373,0.0480407028198242,20.771,427642.309,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoForCausalLM,3.407,6.34,2,2099.207
+4bit-bnb-eager,EleutherAI/gpt-neo-2.7B,0.393,0.0469647369384765,21.221,422222.545,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoForCausalLM,3.36,6.34,2,2099.205
+4bit-gptq-exllama-v2-eager,EleutherAI/gpt-neo-2.7B,0.096,0.0312444162368774,31.836,859295.887,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoForCausalLM,2.072,6.34,2,2001.573
+4bit-gptq-exllama-v1-eager,EleutherAI/gpt-neo-2.7B,0.096,0.0309874725341796,34.59,857231.663,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoForCausalLM,2.055,6.34,2,2001.573
+8bit-bnb-eager,openai-community/gpt2,0.032,0.0303747520446777,32.845,790253.708,pytorch,float16,BnB.8bit,Eager,No Kernel,GPT2LMHeadModel,1.945,6.3,0,257.385
+8bit-bnb-eager,openai-community/gpt2,0.031,0.0289664793014526,34.361,829090.97,pytorch,float16,BnB.8bit,Eager,No Kernel,GPT2LMHeadModel,1.862,6.3,0,258.172
+8bit-bnb-sdpa,openai-community/gpt2,0.029,0.027083888053894,36.861,864667.945,pytorch,float16,BnB.8bit,SDPA,No Kernel,GPT2LMHeadModel,1.739,6.3,0,257.582
+8bit-bnb-sdpa,openai-community/gpt2,0.028,0.0260837440490722,38.231,890151.885,pytorch,float16,BnB.8bit,SDPA,No Kernel,GPT2LMHeadModel,1.677,6.3,0,257.582
+4bit-bnb-eager,openai-community/gpt2,0.023,0.0173355998992919,57.473,1369464.853,pytorch,float16,BnB.4bit,Eager,No Kernel,GPT2LMHeadModel,1.117,6.3,0,216.249
+4bit-bnb-eager,openai-community/gpt2,0.023,0.0167402553558349,59.363,1403623.358,pytorch,float16,BnB.4bit,Eager,No Kernel,GPT2LMHeadModel,1.083,6.3,0,216.249
+4bit-bnb-sdpa,openai-community/gpt2,0.021,0.0149256324768066,66.784,1573853.511,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPT2LMHeadModel,0.968,6.3,0,216.249
+4bit-bnb-sdpa,openai-community/gpt2,0.02,0.0140594244003295,70.728,1659621.229,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPT2LMHeadModel,0.911,6.3,0,216.249
+torchao-int4wo-128-sdpa,openai-community/gpt2,0.025,0.0098612155914306,100.902,2251249.667,pytorch,bfloat16,torchao.4bit,SDPA,No Kernel,GPT2LMHeadModel,0.648,6.3,0,319.411
+4bit-gptq-exllama-v2-eager,openai-community/gpt2,0.013,0.0093684797286987,106.374,2536004.286,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPT2LMHeadModel,0.604,6.3,0,216.903
+torchao-int4wo-128-eager,openai-community/gpt2,0.024,0.0092364797592163,107.726,2445553.823,pytorch,bfloat16,torchao.4bit,Eager,No Kernel,GPT2LMHeadModel,0.608,6.3,0,319.411
+4bit-gptq-exllama-v2-eager,openai-community/gpt2,0.012,0.0091708803176879,108.297,2566279.153,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPT2LMHeadModel,0.593,6.3,0,216.903
+4bit-gptq-exllama-v1-eager,openai-community/gpt2,0.012,0.0090918722152709,109.355,2615568.761,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPT2LMHeadModel,0.588,6.3,0,216.903
+4bit-gptq-exllama-v1-eager,openai-community/gpt2,0.012,0.0089808797836303,110.469,2628588.577,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPT2LMHeadModel,0.58,6.3,0,216.903
+4bit-gptq-exllama-v1-sdpa,openai-community/gpt2,0.01,0.0067303681373596,147.725,3477622.108,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPT2LMHeadModel,0.436,6.3,0,216.903
+4bit-gptq-exllama-v2-sdpa,openai-community/gpt2,0.01,0.00669496011734,148.61,3508136.127,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPT2LMHeadModel,0.434,6.3,0,216.903
+4bit-gptq-exllama-v1-sdpa,openai-community/gpt2,0.01,0.0065746879577636,151.372,3528443.806,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPT2LMHeadModel,0.425,6.3,0,216.903
+4bit-gptq-exllama-v2-sdpa,openai-community/gpt2,0.009,0.0065442719459533,151.813,3596003.453,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPT2LMHeadModel,0.423,6.3,0,216.903
+4bit-gptq-exllama-v1-eager,EleutherAI/gpt-neox-20b,2.338,2.168363525390625,0.461,8928.51,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoXForCausalLM,138.976,5.99,20,13689.86
+4bit-gptq-exllama-v2-eager,EleutherAI/gpt-neox-20b,2.333,2.1668848876953124,0.461,8909.056,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoXForCausalLM,138.842,5.99,20,13689.86
+4bit-gptq-exllama-v1-sdpa,EleutherAI/gpt-neox-20b,2.295,2.154985595703125,0.464,8960.754,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPTNeoXForCausalLM,138.049,5.99,20,13689.871
+4bit-gptq-exllama-v2-sdpa,EleutherAI/gpt-neox-20b,2.291,2.1514691162109374,0.465,8979.453,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPTNeoXForCausalLM,137.816,5.99,20,13689.871
+4bit-bnb-eager,EleutherAI/gpt-neox-20b,3.045,0.2311372833251953,4.327,83376.336,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoXForCausalLM,17.615,5.99,20,14320.03
+4bit-bnb-sdpa,EleutherAI/gpt-neox-20b,3.003,0.2246788330078125,4.453,85829.36,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPTNeoXForCausalLM,17.16,5.99,20,14319.899
+4bit-bnb-eager,EleutherAI/gpt-neox-20b,2.84,0.2171746292114257,4.603,88703.888,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoXForCausalLM,16.531,5.99,20,14320.03
+4bit-bnb-sdpa,EleutherAI/gpt-neox-20b,2.79,0.2096267547607422,4.771,91814.974,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPTNeoXForCausalLM,16.0,5.99,20,14319.899
+4bit-gptq-exllama-v1-eager,EleutherAI/gpt-neox-20b,0.635,0.0687756462097168,14.523,275512.551,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoXForCausalLM,4.973,5.99,20,13237.237
+4bit-gptq-exllama-v2-eager,EleutherAI/gpt-neox-20b,0.636,0.0687289924621582,14.537,280287.54,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoXForCausalLM,4.971,5.99,20,13237.237
+4bit-gptq-exllama-v1-sdpa,EleutherAI/gpt-neox-20b,0.596,0.0648102722167968,15.432,297461.642,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPTNeoXForCausalLM,4.68,5.99,20,13237.636
+4bit-gptq-exllama-v2-sdpa,EleutherAI/gpt-neox-20b,0.596,0.0647346572875976,15.447,297418.671,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPTNeoXForCausalLM,4.676,5.99,20,13237.636
+4bit-bnb-eager,EleutherAI/pythia-12b,1.679,0.135350975036621,7.379,141546.897,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoXForCausalLM,10.216,5.93,12,8756.638
+4bit-bnb-sdpa,EleutherAI/pythia-12b,1.659,0.1305798416137695,7.651,147328.39,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPTNeoXForCausalLM,9.901,5.93,12,8756.507
+4bit-bnb-eager,EleutherAI/pythia-12b,1.577,0.1280681076049804,7.798,149967.301,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoXForCausalLM,9.661,5.93,12,8756.638
+4bit-bnb-sdpa,EleutherAI/pythia-12b,1.562,0.1219380645751953,8.189,157772.048,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPTNeoXForCausalLM,9.259,5.93,12,8756.507
+8bit-bnb-eager,EleutherAI/pythia-12b,0.162,0.0921861114501953,10.817,216337.469,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTNeoXForCausalLM,5.979,5.93,12,13389.08
+8bit-bnb-eager,EleutherAI/pythia-12b,0.168,0.0905208778381347,11.032,213788.122,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTNeoXForCausalLM,5.879,5.93,12,13389.08
+8bit-bnb-sdpa,EleutherAI/pythia-12b,0.138,0.0860069122314453,11.604,230178.326,pytorch,float16,BnB.8bit,SDPA,No Kernel,GPTNeoXForCausalLM,5.567,5.93,12,13391.347
+8bit-bnb-sdpa,EleutherAI/pythia-12b,0.148,0.084654239654541,11.788,227783.81,pytorch,float16,BnB.8bit,SDPA,No Kernel,GPTNeoXForCausalLM,5.49,5.93,12,13391.347
+4bit-gptq-exllama-v2-eager,EleutherAI/pythia-12b,0.324,0.0431947994232177,23.147,446528.434,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoXForCausalLM,3.046,5.93,12,8118.577
+4bit-gptq-exllama-v1-eager,EleutherAI/pythia-12b,0.321,0.0431072330474853,23.159,424599.761,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoXForCausalLM,3.036,5.93,12,8118.577
+4bit-gptq-exllama-v2-eager,EleutherAI/pythia-12b,0.322,0.0429866561889648,23.245,448695.756,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoXForCausalLM,3.032,5.93,12,8118.577
+4bit-gptq-exllama-v1-eager,EleutherAI/pythia-12b,0.321,0.0429989585876464,23.256,447216.874,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoXForCausalLM,3.03,5.93,12,8118.577
+4bit-gptq-exllama-v1-sdpa,EleutherAI/pythia-12b,0.303,0.0392706718444824,25.453,489744.559,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPTNeoXForCausalLM,2.779,5.93,12,8120.408
+4bit-gptq-exllama-v2-sdpa,EleutherAI/pythia-12b,0.301,0.0392081756591796,25.493,488670.58,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPTNeoXForCausalLM,2.772,5.93,12,8120.408
+4bit-gptq-exllama-v1-sdpa,EleutherAI/pythia-12b,0.3,0.0391464958190918,25.547,491194.281,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPTNeoXForCausalLM,2.766,5.93,12,8120.408
+4bit-gptq-exllama-v2-sdpa,EleutherAI/pythia-12b,0.298,0.0389878387451171,25.626,492921.567,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPTNeoXForCausalLM,2.758,5.93,12,8120.408
+8bit-bnb-eager,EleutherAI/pythia-160m,0.032,0.0306253757476806,32.581,752377.657,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTNeoXForCausalLM,1.96,5.62,0,360.532
+8bit-bnb-eager,EleutherAI/pythia-160m,0.031,0.0303573598861694,32.766,769906.695,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTNeoXForCausalLM,1.95,5.62,0,360.532
+8bit-bnb-sdpa,EleutherAI/pythia-160m,0.029,0.0285619525909423,34.905,818938.716,pytorch,float16,BnB.8bit,SDPA,No Kernel,GPTNeoXForCausalLM,1.834,5.62,0,361.45
+8bit-bnb-sdpa,EleutherAI/pythia-160m,0.029,0.0284204320907592,35.117,806401.876,pytorch,float16,BnB.8bit,SDPA,No Kernel,GPTNeoXForCausalLM,1.822,5.62,0,361.45
+4bit-bnb-eager,EleutherAI/pythia-160m,0.023,0.0182669925689697,54.51,1266207.684,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoXForCausalLM,1.176,5.62,0,317.823
+4bit-bnb-eager,EleutherAI/pythia-160m,0.024,0.0181625919342041,54.965,1242283.378,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoXForCausalLM,1.171,5.62,0,317.823
+4bit-bnb-sdpa,EleutherAI/pythia-160m,0.021,0.0158292479515075,62.871,1411170.866,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPTNeoXForCausalLM,1.024,5.62,0,317.823
+4bit-bnb-sdpa,EleutherAI/pythia-160m,0.021,0.0156132960319519,63.612,1471948.561,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPTNeoXForCausalLM,1.011,5.62,0,317.823
+4bit-gptq-exllama-v2-eager,EleutherAI/pythia-160m,0.014,0.0114759521484375,86.393,2028163.932,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoXForCausalLM,0.739,5.62,0,317.953
+4bit-gptq-exllama-v1-eager,EleutherAI/pythia-160m,0.014,0.0114031839370727,87.328,2035109.961,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoXForCausalLM,0.734,5.62,0,317.953
+4bit-gptq-exllama-v2-eager,EleutherAI/pythia-160m,0.014,0.011176800251007,89.079,2068011.954,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoXForCausalLM,0.722,5.62,0,317.953
+4bit-gptq-exllama-v1-eager,EleutherAI/pythia-160m,0.013,0.0111309919357299,89.548,2103072.577,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoXForCausalLM,0.716,5.62,0,317.953
+4bit-gptq-exllama-v1-sdpa,EleutherAI/pythia-160m,0.011,0.0089897279739379,110.458,1933047.224,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPTNeoXForCausalLM,0.582,5.62,0,317.953
+4bit-gptq-exllama-v2-sdpa,EleutherAI/pythia-160m,0.011,0.0088576159477233,112.379,1949391.124,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPTNeoXForCausalLM,0.572,5.62,0,317.953
+4bit-gptq-exllama-v1-sdpa,EleutherAI/pythia-160m,0.011,0.0088393597602844,112.688,2631617.755,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPTNeoXForCausalLM,0.569,5.62,0,317.953
+4bit-gptq-exllama-v2-sdpa,EleutherAI/pythia-160m,0.011,0.008687439918518,114.164,2674453.166,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPTNeoXForCausalLM,0.562,5.62,0,317.953
+8bit-bnb-eager,openai-community/gpt2-large,0.086,0.0836199188232421,11.93,279642.926,pytorch,float16,BnB.8bit,Eager,No Kernel,GPT2LMHeadModel,5.366,5.48,0,1018.21
+8bit-bnb-sdpa,openai-community/gpt2-large,0.077,0.0756206893920898,13.181,308193.486,pytorch,float16,BnB.8bit,SDPA,No Kernel,GPT2LMHeadModel,4.855,5.48,0,1014.605
+4bit-bnb-eager,openai-community/gpt2-large,0.115,0.0479812965393066,20.778,473162.048,pytorch,float16,BnB.4bit,Eager,No Kernel,GPT2LMHeadModel,3.145,5.48,0,716.978
+4bit-bnb-sdpa,openai-community/gpt2-large,0.111,0.0403603839874267,24.655,563663.994,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPT2LMHeadModel,2.66,5.48,0,716.977
+4bit-gptq-exllama-v2-eager,openai-community/gpt2-large,0.036,0.0268670406341552,37.123,843993.95,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPT2LMHeadModel,1.734,5.48,0,686.364
+4bit-gptq-exllama-v1-eager,openai-community/gpt2-large,0.035,0.0255960960388183,38.928,882537.139,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPT2LMHeadModel,1.653,5.48,0,686.364
+4bit-gptq-exllama-v2-eager,openai-community/gpt2-large,0.035,0.0242156476974487,41.001,919361.419,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPT2LMHeadModel,1.571,5.48,0,689.095
+4bit-gptq-exllama-v1-eager,openai-community/gpt2-large,0.035,0.0239909114837646,41.365,963965.122,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPT2LMHeadModel,1.551,5.48,0,689.095
+4bit-gptq-exllama-v1-sdpa,openai-community/gpt2-large,0.031,0.0192726888656616,51.715,1151122.551,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPT2LMHeadModel,1.25,5.48,0,686.364
+4bit-gptq-exllama-v2-sdpa,openai-community/gpt2-large,0.031,0.0189457607269287,52.612,1165180.552,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPT2LMHeadModel,1.227,5.48,0,686.364
+4bit-gptq-exllama-v1-sdpa,openai-community/gpt2-large,0.031,0.0178175201416015,56.288,1287099.366,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPT2LMHeadModel,1.156,5.48,0,689.095
+4bit-gptq-exllama-v2-sdpa,openai-community/gpt2-large,0.031,0.0171953115463256,58.068,1308556.668,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPT2LMHeadModel,1.11,5.48,0,689.095
+8bit-bnb-eager,togethercomputer/RedPajama-INCITE-Base-3B-v1,0.083,0.0812158584594726,12.301,273677.399,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTNeoXForCausalLM,5.202,5.43,3,3472.456
+8bit-bnb-sdpa,togethercomputer/RedPajama-INCITE-Base-3B-v1,0.073,0.0732187843322753,13.629,298748.633,pytorch,float16,BnB.8bit,SDPA,No Kernel,GPTNeoXForCausalLM,4.686,5.43,3,3469.31
+4bit-bnb-eager,togethercomputer/RedPajama-INCITE-Base-3B-v1,0.37,0.0510092964172363,19.564,408982.706,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoXForCausalLM,3.588,5.43,3,2438.581
+4bit-bnb-sdpa,togethercomputer/RedPajama-INCITE-Base-3B-v1,0.357,0.0415606575012207,23.998,478024.451,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPTNeoXForCausalLM,2.98,5.43,3,2438.45
+4bit-gptq-exllama-v2-eager,EleutherAI/gpt-neo-1.3B,0.161,0.141317153930664,7.076,136388.246,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoForCausalLM,9.064,5.33,1,1164.242
+4bit-gptq-exllama-v1-eager,EleutherAI/gpt-neo-1.3B,0.161,0.1411591262817382,7.085,136493.368,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoForCausalLM,9.055,5.33,1,1164.242
+8bit-bnb-eager,EleutherAI/gpt-neo-1.3B,0.081,0.077283935546875,12.917,296544.313,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTNeoForCausalLM,4.964,5.33,1,1664.865
+8bit-bnb-eager,EleutherAI/gpt-neo-1.3B,0.077,0.07348726272583,13.591,302785.611,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTNeoForCausalLM,4.715,5.33,1,1664.864
+4bit-bnb-eager,EleutherAI/gpt-neo-1.3B,0.196,0.0364644336700439,27.324,590015.602,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoForCausalLM,2.499,5.33,1,1174.006
+4bit-bnb-eager,EleutherAI/gpt-neo-1.3B,0.207,0.0360867824554443,27.673,583950.091,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoForCausalLM,2.487,5.33,1,1174.004
+4bit-gptq-exllama-v1-eager,EleutherAI/gpt-neo-1.3B,0.055,0.0234182720184326,42.489,1185499.251,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoForCausalLM,1.535,5.33,1,1117.181
+4bit-gptq-exllama-v2-eager,EleutherAI/gpt-neo-1.3B,0.053,0.0184407682418823,53.947,1166073.447,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoForCausalLM,1.221,5.33,1,1117.181
+8bit-bnb-eager,stabilityai/stablelm-2-1_6b,0.088,0.0872806396484375,11.434,265423.187,pytorch,float16,BnB.8bit,Eager,No Kernel,StableLmForCausalLM,5.603,5.22,1,2216.087
+8bit-bnb-sdpa,stabilityai/stablelm-2-1_6b,0.083,0.0828913917541503,12.037,280640.444,pytorch,float16,BnB.8bit,SDPA,No Kernel,StableLmForCausalLM,5.316,5.22,1,2219.49
+4bit-bnb-eager,stabilityai/stablelm-2-1_6b,0.189,0.0432543678283691,23.022,505278.791,pytorch,float16,BnB.4bit,Eager,No Kernel,StableLmForCausalLM,2.923,5.22,1,1681.563
+4bit-bnb-sdpa,stabilityai/stablelm-2-1_6b,0.184,0.040119327545166,24.802,548183.986,pytorch,float16,BnB.4bit,SDPA,No Kernel,StableLmForCausalLM,2.721,5.22,1,1681.432
+4bit-gptq-exllama-v1-eager,stabilityai/stablelm-2-1_6b,0.048,0.0222150239944458,45.002,997154.528,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,StableLmForCausalLM,1.451,5.22,1,1592.856
+4bit-gptq-exllama-v2-eager,stabilityai/stablelm-2-1_6b,0.048,0.0216378564834594,46.079,1004434.291,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,StableLmForCausalLM,1.416,5.22,1,1592.856
+4bit-gptq-exllama-v1-sdpa,stabilityai/stablelm-2-1_6b,0.042,0.018102463722229,55.025,1178178.87,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,StableLmForCausalLM,1.189,5.22,1,1589.166
+4bit-gptq-exllama-v2-sdpa,stabilityai/stablelm-2-1_6b,0.042,0.0175484800338745,56.521,1215155.958,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,StableLmForCausalLM,1.156,5.22,1,1589.166
+8bit-bnb-eager,Qwen/Qwen1.5-0.5B,0.095,0.0914664649963379,10.909,254181.247,pytorch,float16,BnB.8bit,Eager,No Kernel,Qwen2ForCausalLM,5.869,5.14,0,1096.745
+8bit-bnb-eager,Qwen/Qwen1.5-0.5B,0.093,0.0900450859069824,11.075,256183.444,pytorch,float16,BnB.8bit,Eager,No Kernel,Qwen2ForCausalLM,5.783,5.14,0,1096.743
+8bit-bnb-sdpa,Qwen/Qwen1.5-0.5B,0.091,0.0883030242919921,11.296,264373.739,pytorch,float16,BnB.8bit,SDPA,No Kernel,Qwen2ForCausalLM,5.666,5.14,0,1096.745
+8bit-bnb-sdpa,Qwen/Qwen1.5-0.5B,0.089,0.086175666809082,11.572,265084.606,pytorch,float16,BnB.8bit,SDPA,No Kernel,Qwen2ForCausalLM,5.533,5.14,0,1096.743
+4bit-bnb-eager,Qwen/Qwen1.5-0.5B,0.063,0.0440995826721191,22.584,521160.664,pytorch,float16,BnB.4bit,Eager,No Kernel,Qwen2ForCausalLM,2.844,5.14,0,957.78
+4bit-bnb-eager,Qwen/Qwen1.5-0.5B,0.062,0.043079137802124,23.141,515509.505,pytorch,float16,BnB.4bit,Eager,No Kernel,Qwen2ForCausalLM,2.782,5.14,0,957.778
+4bit-bnb-sdpa,Qwen/Qwen1.5-0.5B,0.059,0.0407999687194824,24.427,559434.113,pytorch,float16,BnB.4bit,SDPA,No Kernel,Qwen2ForCausalLM,2.637,5.14,0,957.78
+4bit-bnb-sdpa,Qwen/Qwen1.5-0.5B,0.059,0.0397188472747802,25.076,561774.128,pytorch,float16,BnB.4bit,SDPA,No Kernel,Qwen2ForCausalLM,2.568,5.14,0,957.778
+4bit-gptq-exllama-v2-eager,Qwen/Qwen1.5-0.5B,0.039,0.031614912033081,34.641,947599.339,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Qwen2ForCausalLM,2.043,5.14,0,949.241
+4bit-gptq-exllama-v1-sdpa,Qwen/Qwen1.5-0.5B,0.035,0.0278646717071533,35.82,1113092.97,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,Qwen2ForCausalLM,1.788,5.14,0,949.241
+4bit-gptq-exllama-v1-eager,Qwen/Qwen1.5-0.5B,0.031,0.0239252319335937,40.96,866934.542,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Qwen2ForCausalLM,1.546,5.14,0,949.241
+4bit-gptq-exllama-v2-eager,Qwen/Qwen1.5-0.5B,0.031,0.0237344636917114,41.967,957551.638,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,Qwen2ForCausalLM,1.53,5.14,0,949.241
+4bit-gptq-exllama-v1-eager,Qwen/Qwen1.5-0.5B,0.03,0.0236465282440185,42.112,955226.497,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,Qwen2ForCausalLM,1.525,5.14,0,949.241
+4bit-gptq-exllama-v2-sdpa,Qwen/Qwen1.5-0.5B,0.027,0.020205807685852,48.305,1112379.609,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,Qwen2ForCausalLM,1.306,5.14,0,949.241
+4bit-gptq-exllama-v2-sdpa,Qwen/Qwen1.5-0.5B,0.027,0.0202194881439208,49.26,1110696.923,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,Qwen2ForCausalLM,1.305,5.14,0,949.241
+4bit-gptq-exllama-v1-sdpa,Qwen/Qwen1.5-0.5B,0.026,0.0199108638763427,50.017,1116120.165,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,Qwen2ForCausalLM,1.284,5.14,0,949.241
+8bit-bnb-eager,EleutherAI/pythia-410m,0.062,0.0605182075500488,16.488,382291.281,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTNeoXForCausalLM,3.885,5.11,0,748.24
+8bit-bnb-eager,EleutherAI/pythia-410m,0.062,0.0598653583526611,16.683,379879.498,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTNeoXForCausalLM,3.837,5.11,0,748.24
+8bit-bnb-sdpa,EleutherAI/pythia-410m,0.057,0.0562174072265625,17.759,408364.681,pytorch,float16,BnB.8bit,SDPA,No Kernel,GPTNeoXForCausalLM,3.602,5.11,0,751.398
+8bit-bnb-sdpa,EleutherAI/pythia-410m,0.056,0.05600239944458,17.815,417227.923,pytorch,float16,BnB.8bit,SDPA,No Kernel,GPTNeoXForCausalLM,3.591,5.11,0,751.398
+4bit-bnb-eager,EleutherAI/pythia-410m,0.061,0.0355351829528808,28.057,653353.684,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoXForCausalLM,2.306,5.11,0,611.074
+4bit-bnb-eager,EleutherAI/pythia-410m,0.062,0.035071455001831,28.481,632225.365,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoXForCausalLM,2.274,5.11,0,611.074
+4bit-bnb-sdpa,EleutherAI/pythia-410m,0.05,0.030900239944458,32.316,721558.756,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPTNeoXForCausalLM,2.0,5.11,0,611.074
+4bit-bnb-sdpa,EleutherAI/pythia-410m,0.049,0.0302246408462524,32.99,754127.956,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPTNeoXForCausalLM,1.96,5.11,0,611.074
+4bit-gptq-exllama-v2-eager,EleutherAI/pythia-410m,0.033,0.0285979681015014,34.799,810403.917,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoXForCausalLM,1.842,5.11,0,605.086
+4bit-gptq-exllama-v1-eager,EleutherAI/pythia-410m,0.026,0.0216315517425537,46.056,823438.812,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoXForCausalLM,1.394,5.11,0,605.086
+4bit-gptq-exllama-v2-eager,EleutherAI/pythia-410m,0.026,0.021511360168457,46.265,1086555.728,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoXForCausalLM,1.389,5.11,0,605.086
+4bit-gptq-exllama-v1-eager,EleutherAI/pythia-410m,0.026,0.0213770236968994,46.48,1102363.869,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoXForCausalLM,1.38,5.11,0,605.086
+4bit-gptq-exllama-v2-sdpa,EleutherAI/pythia-410m,0.02,0.0166222562789917,59.88,1355644.542,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPTNeoXForCausalLM,1.073,5.11,0,605.086
+4bit-gptq-exllama-v1-sdpa,EleutherAI/pythia-410m,0.02,0.0166074075698852,59.936,1374487.524,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPTNeoXForCausalLM,1.069,5.11,0,605.086
+4bit-gptq-exllama-v1-sdpa,EleutherAI/pythia-410m,0.02,0.0163043041229248,60.822,1388338.217,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPTNeoXForCausalLM,1.053,5.11,0,605.086
+4bit-gptq-exllama-v2-sdpa,EleutherAI/pythia-410m,0.02,0.016319727897644,61.034,1420167.748,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPTNeoXForCausalLM,1.051,5.11,0,605.086
+4bit-bnb-eager,tiiuae/falcon-7b,0.989,0.0881601905822754,11.298,222190.037,pytorch,float16,BnB.4bit,Eager,No Kernel,FalconForCausalLM,6.56,5.1,7,4927.108
+8bit-bnb-eager,tiiuae/falcon-7b,0.11,0.0792101783752441,12.583,266045.466,pytorch,float16,BnB.8bit,Eager,No Kernel,FalconForCausalLM,5.096,5.1,7,7312.01
+8bit-bnb-eager,EleutherAI/gpt-neo-125m,0.04,0.0385128002166748,25.859,610610.009,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTNeoForCausalLM,2.473,4.38,0,261.883
+8bit-bnb-eager,EleutherAI/gpt-neo-125m,0.039,0.0378087520599365,26.416,603144.732,pytorch,float16,BnB.8bit,Eager,No Kernel,GPTNeoForCausalLM,2.424,4.38,0,261.881
+4bit-gptq-exllama-v2-eager,EleutherAI/gpt-neo-125m,0.024,0.0215066556930542,46.249,979108.633,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoForCausalLM,1.385,4.38,0,221.272
+4bit-gptq-exllama-v1-eager,EleutherAI/gpt-neo-125m,0.024,0.0215082721710205,46.268,978901.092,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoForCausalLM,1.386,4.38,0,221.272
+4bit-bnb-eager,EleutherAI/gpt-neo-125m,0.027,0.0187031364440917,53.161,1240346.82,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoForCausalLM,1.211,4.38,0,224.298
+4bit-bnb-eager,EleutherAI/gpt-neo-125m,0.026,0.0181715202331542,54.829,1243905.748,pytorch,float16,BnB.4bit,Eager,No Kernel,GPTNeoForCausalLM,1.176,4.38,0,224.296
+4bit-gptq-exllama-v2-eager,EleutherAI/gpt-neo-125m,0.016,0.0124355516433715,79.919,2424832.627,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPTNeoForCausalLM,0.804,4.38,0,225.806
+4bit-gptq-exllama-v1-eager,EleutherAI/gpt-neo-125m,0.013,0.0096843042373657,102.901,2275600.47,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPTNeoForCausalLM,0.626,4.38,0,225.806
+8bit-bnb-eager,distilbert/distilgpt2,0.018,0.0158470883369445,62.902,1502508.936,pytorch,float16,BnB.8bit,Eager,No Kernel,GPT2LMHeadModel,1.02,3.9,0,198.966
+8bit-bnb-sdpa,distilbert/distilgpt2,0.016,0.0144111680984497,69.177,1638435.298,pytorch,float16,BnB.8bit,SDPA,No Kernel,GPT2LMHeadModel,0.932,3.9,0,196.673
+4bit-bnb-eager,distilbert/distilgpt2,0.014,0.0094167041778564,105.748,2523784.807,pytorch,float16,BnB.4bit,Eager,No Kernel,GPT2LMHeadModel,0.609,3.9,0,177.939
+4bit-bnb-sdpa,distilbert/distilgpt2,0.012,0.0082407684326171,120.007,2850627.819,pytorch,float16,BnB.4bit,SDPA,No Kernel,GPT2LMHeadModel,0.537,3.9,0,177.939
+4bit-gptq-exllama-v2-eager,distilbert/distilgpt2,0.008,0.0052873117923736,187.981,4467345.137,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV2,GPT2LMHeadModel,0.343,3.9,0,180.298
+4bit-gptq-exllama-v1-eager,distilbert/distilgpt2,0.008,0.0052080640792846,190.674,4598943.446,pytorch,float16,GPTQ.4bit,Eager,GPTQ.ExllamaV1,GPT2LMHeadModel,0.337,3.9,0,180.298
+4bit-gptq-exllama-v2-sdpa,distilbert/distilgpt2,0.007,0.0040577278137207,244.908,5833169.359,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV2,GPT2LMHeadModel,0.263,3.9,0,180.298
+4bit-gptq-exllama-v1-sdpa,distilbert/distilgpt2,0.007,0.0039872961044311,248.532,5866817.477,pytorch,float16,GPTQ.4bit,SDPA,GPTQ.ExllamaV1,GPT2LMHeadModel,0.259,3.9,0,180.298

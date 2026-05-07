@@ -1,0 +1,4 @@
+machine,description,rows,file
+1xA100,A100-80GB-275W 🖥️,287,llm-perf-leaderboard-1xA100.csv
+1xT4,T4-16GB-70W 🖥️,455,llm-perf-leaderboard-1xT4.csv
+32vCPU-C7i,Intel-Xeon-SPR-385W 🖥️,297,llm-perf-leaderboard-32vCPU-C7i.csv
